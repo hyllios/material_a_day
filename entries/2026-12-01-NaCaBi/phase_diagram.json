@@ -1,0 +1,246 @@
+{
+ "target": "NaCaBi",
+ "table": "energy_runs_pbe",
+ "corners": [
+  "Bi",
+  "Ca",
+  "Na"
+ ],
+ "n_system_hull_phases": 12,
+ "phases": [
+  {
+   "formula": "Bi",
+   "x": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm003157553",
+   "target": false
+  },
+  {
+   "formula": "CaBi2",
+   "x": [
+    0.666667,
+    0.333333,
+    0.0
+   ],
+   "dE_meV_per_atom": -540.14,
+   "mat_id": "agm002141131",
+   "target": false
+  },
+  {
+   "formula": "Na2CaBi3",
+   "x": [
+    0.5,
+    0.166667,
+    0.333333
+   ],
+   "dE_meV_per_atom": -464.96,
+   "mat_id": "agm005722618",
+   "target": false
+  },
+  {
+   "formula": "NaBi",
+   "x": [
+    0.5,
+    0.0,
+    0.5
+   ],
+   "dE_meV_per_atom": -309.22,
+   "mat_id": "agm091562325",
+   "target": false
+  },
+  {
+   "formula": "Ca11Bi10",
+   "x": [
+    0.47619,
+    0.52381,
+    0.0
+   ],
+   "dE_meV_per_atom": -810.06,
+   "mat_id": "agm003248914",
+   "target": false
+  },
+  {
+   "formula": "Ca16Bi11",
+   "x": [
+    0.407407,
+    0.592593,
+    0.0
+   ],
+   "dE_meV_per_atom": -870.42,
+   "mat_id": "agm007751946",
+   "target": false
+  },
+  {
+   "formula": "Ca5Bi3",
+   "x": [
+    0.375,
+    0.625,
+    0.0
+   ],
+   "dE_meV_per_atom": -847.41,
+   "mat_id": "agm003241503",
+   "target": false
+  },
+  {
+   "formula": "Ca2Bi",
+   "x": [
+    0.333333,
+    0.666667,
+    0.0
+   ],
+   "dE_meV_per_atom": -762.81,
+   "mat_id": "agm002260689",
+   "target": false
+  },
+  {
+   "formula": "NaCaBi",
+   "x": [
+    0.333333,
+    0.333333,
+    0.333333
+   ],
+   "dE_meV_per_atom": -667.53,
+   "mat_id": "agm002165700",
+   "target": true
+  },
+  {
+   "formula": "Na3Bi",
+   "x": [
+    0.25,
+    0.0,
+    0.75
+   ],
+   "dE_meV_per_atom": -378.55,
+   "mat_id": "agm081606511",
+   "target": false
+  },
+  {
+   "formula": "Ca",
+   "x": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm002140803",
+   "target": false
+  },
+  {
+   "formula": "Na",
+   "x": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm003157427",
+   "target": false
+  }
+ ],
+ "tie_lines": [
+  [
+   "Bi",
+   "CaBi2"
+  ],
+  [
+   "Bi",
+   "NaBi"
+  ],
+  [
+   "Ca",
+   "Ca2Bi"
+  ],
+  [
+   "Ca",
+   "Na"
+  ],
+  [
+   "Ca11Bi10",
+   "Ca16Bi11"
+  ],
+  [
+   "Ca11Bi10",
+   "CaBi2"
+  ],
+  [
+   "Ca11Bi10",
+   "Na2CaBi3"
+  ],
+  [
+   "Ca11Bi10",
+   "Na3Bi"
+  ],
+  [
+   "Ca11Bi10",
+   "NaBi"
+  ],
+  [
+   "Ca11Bi10",
+   "NaCaBi"
+  ],
+  [
+   "Ca16Bi11",
+   "Ca5Bi3"
+  ],
+  [
+   "Ca16Bi11",
+   "NaCaBi"
+  ],
+  [
+   "Ca2Bi",
+   "Ca5Bi3"
+  ],
+  [
+   "Ca2Bi",
+   "Na"
+  ],
+  [
+   "Ca5Bi3",
+   "Na"
+  ],
+  [
+   "Ca5Bi3",
+   "NaCaBi"
+  ],
+  [
+   "CaBi2",
+   "Na2CaBi3"
+  ],
+  [
+   "CaBi2",
+   "NaBi"
+  ],
+  [
+   "Na",
+   "Na3Bi"
+  ],
+  [
+   "Na",
+   "NaCaBi"
+  ],
+  [
+   "Na2CaBi3",
+   "NaBi"
+  ],
+  [
+   "Na3Bi",
+   "NaBi"
+  ],
+  [
+   "Na3Bi",
+   "NaCaBi"
+  ]
+ ],
+ "target_neighbours": [
+  "Ca11Bi10",
+  "Ca16Bi11",
+  "Ca5Bi3",
+  "Na",
+  "Na3Bi"
+ ],
+ "note": ""
+}
