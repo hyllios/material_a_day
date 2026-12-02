@@ -1,0 +1,383 @@
+{
+ "target": "SbCl3F2",
+ "table": "energy_runs_pbe",
+ "corners": [
+  "Cl2",
+  "F2",
+  "Sb"
+ ],
+ "n_system_hull_phases": 18,
+ "phases": [
+  {
+   "formula": "Cl2",
+   "x": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm002056207",
+   "target": false
+  },
+  {
+   "formula": "SbCl5",
+   "x": [
+    0.833333,
+    0.0,
+    0.166667
+   ],
+   "dE_meV_per_atom": -637.3,
+   "mat_id": "agm002143627",
+   "target": false
+  },
+  {
+   "formula": "SbCl3",
+   "x": [
+    0.75,
+    0.0,
+    0.25
+   ],
+   "dE_meV_per_atom": -875.15,
+   "mat_id": "agm002205242",
+   "target": false
+  },
+  {
+   "formula": "SbCl4F",
+   "x": [
+    0.666667,
+    0.166667,
+    0.166667
+   ],
+   "dE_meV_per_atom": -976.62,
+   "mat_id": "agm003232204",
+   "target": false
+  },
+  {
+   "formula": "Sb2Cl7F3",
+   "x": [
+    0.583333,
+    0.25,
+    0.166667
+   ],
+   "dE_meV_per_atom": -1138.22,
+   "mat_id": "agm003233247",
+   "target": false
+  },
+  {
+   "formula": "SbCl3F2",
+   "x": [
+    0.5,
+    0.333333,
+    0.166667
+   ],
+   "dE_meV_per_atom": -1297.73,
+   "mat_id": "agm003232050",
+   "target": true
+  },
+  {
+   "formula": "ClF3",
+   "x": [
+    0.25,
+    0.75,
+    0.0
+   ],
+   "dE_meV_per_atom": -631.95,
+   "mat_id": "agm003240925",
+   "target": false
+  },
+  {
+   "formula": "ClF5",
+   "x": [
+    0.166667,
+    0.833333,
+    0.0
+   ],
+   "dE_meV_per_atom": -599.84,
+   "mat_id": "agm002148192",
+   "target": false
+  },
+  {
+   "formula": "Sb2Cl2F11",
+   "x": [
+    0.133333,
+    0.733333,
+    0.133333
+   ],
+   "dE_meV_per_atom": -1838.39,
+   "mat_id": "agm007876986",
+   "target": false
+  },
+  {
+   "formula": "SbClF8",
+   "x": [
+    0.1,
+    0.8,
+    0.1
+   ],
+   "dE_meV_per_atom": -1610.32,
+   "mat_id": "agm003227032",
+   "target": false
+  },
+  {
+   "formula": "Sb3(ClF8)2",
+   "x": [
+    0.095238,
+    0.761905,
+    0.142857
+   ],
+   "dE_meV_per_atom": -1945.8,
+   "mat_id": "agm007890120",
+   "target": false
+  },
+  {
+   "formula": "SbClF10",
+   "x": [
+    0.083333,
+    0.833333,
+    0.083333
+   ],
+   "dE_meV_per_atom": -1412.58,
+   "mat_id": "agm003251652",
+   "target": false
+  },
+  {
+   "formula": "F2",
+   "x": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm003188458",
+   "target": false
+  },
+  {
+   "formula": "SbF5",
+   "x": [
+    0.0,
+    0.833333,
+    0.166667
+   ],
+   "dE_meV_per_atom": -2193.17,
+   "mat_id": "agm008241989",
+   "target": false
+  },
+  {
+   "formula": "SbF4",
+   "x": [
+    0.0,
+    0.8,
+    0.2
+   ],
+   "dE_meV_per_atom": -2277.42,
+   "mat_id": "agm137428707",
+   "target": false
+  },
+  {
+   "formula": "Sb2F7",
+   "x": [
+    0.0,
+    0.777778,
+    0.222222
+   ],
+   "dE_meV_per_atom": -2323.11,
+   "mat_id": "agm003271864",
+   "target": false
+  },
+  {
+   "formula": "SbF3",
+   "x": [
+    0.0,
+    0.75,
+    0.25
+   ],
+   "dE_meV_per_atom": -2348.35,
+   "mat_id": "agm081247897",
+   "target": false
+  },
+  {
+   "formula": "Sb",
+   "x": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm003157733",
+   "target": false
+  }
+ ],
+ "tie_lines": [
+  [
+   "Cl2",
+   "ClF3"
+  ],
+  [
+   "Cl2",
+   "Sb2Cl2F11"
+  ],
+  [
+   "Cl2",
+   "Sb2Cl7F3"
+  ],
+  [
+   "Cl2",
+   "Sb3(ClF8)2"
+  ],
+  [
+   "Cl2",
+   "SbCl3"
+  ],
+  [
+   "Cl2",
+   "SbCl3F2"
+  ],
+  [
+   "Cl2",
+   "SbCl4F"
+  ],
+  [
+   "Cl2",
+   "SbCl5"
+  ],
+  [
+   "Cl2",
+   "SbClF8"
+  ],
+  [
+   "Cl2",
+   "SbF4"
+  ],
+  [
+   "Cl2",
+   "SbF5"
+  ],
+  [
+   "ClF3",
+   "ClF5"
+  ],
+  [
+   "ClF3",
+   "SbClF8"
+  ],
+  [
+   "ClF5",
+   "F2"
+  ],
+  [
+   "ClF5",
+   "SbClF10"
+  ],
+  [
+   "ClF5",
+   "SbClF8"
+  ],
+  [
+   "F2",
+   "SbClF10"
+  ],
+  [
+   "F2",
+   "SbF5"
+  ],
+  [
+   "Sb",
+   "SbCl3"
+  ],
+  [
+   "Sb",
+   "SbF3"
+  ],
+  [
+   "Sb2Cl2F11",
+   "Sb3(ClF8)2"
+  ],
+  [
+   "Sb2Cl2F11",
+   "SbClF8"
+  ],
+  [
+   "Sb2Cl7F3",
+   "Sb2F7"
+  ],
+  [
+   "Sb2Cl7F3",
+   "SbCl3F2"
+  ],
+  [
+   "Sb2Cl7F3",
+   "SbCl4F"
+  ],
+  [
+   "Sb2F7",
+   "SbCl3F2"
+  ],
+  [
+   "Sb2F7",
+   "SbCl4F"
+  ],
+  [
+   "Sb2F7",
+   "SbF3"
+  ],
+  [
+   "Sb2F7",
+   "SbF4"
+  ],
+  [
+   "Sb3(ClF8)2",
+   "SbClF8"
+  ],
+  [
+   "Sb3(ClF8)2",
+   "SbF5"
+  ],
+  [
+   "SbCl3",
+   "SbCl4F"
+  ],
+  [
+   "SbCl3",
+   "SbCl5"
+  ],
+  [
+   "SbCl3",
+   "SbF3"
+  ],
+  [
+   "SbCl3F2",
+   "SbF4"
+  ],
+  [
+   "SbCl4F",
+   "SbCl5"
+  ],
+  [
+   "SbCl4F",
+   "SbF3"
+  ],
+  [
+   "SbClF10",
+   "SbClF8"
+  ],
+  [
+   "SbClF10",
+   "SbF5"
+  ],
+  [
+   "SbClF8",
+   "SbF5"
+  ],
+  [
+   "SbF4",
+   "SbF5"
+  ]
+ ],
+ "target_neighbours": [
+  "Cl2",
+  "Sb2Cl7F3",
+  "Sb2F7",
+  "SbF4"
+ ],
+ "note": ""
+}
