@@ -1,0 +1,84 @@
+{
+ "target": "Pb3O4",
+ "table": "energy_runs_pbe",
+ "corners": [
+  "O2",
+  "Pb"
+ ],
+ "n_system_hull_phases": 5,
+ "phases": [
+  {
+   "formula": "O2",
+   "x": [
+    1.0,
+    0.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm002119100",
+   "target": false
+  },
+  {
+   "formula": "PbO2",
+   "x": [
+    0.666667,
+    0.333333
+   ],
+   "dE_meV_per_atom": -814.08,
+   "mat_id": "agm003272243",
+   "target": false
+  },
+  {
+   "formula": "Pb3O4",
+   "x": [
+    0.571429,
+    0.428571
+   ],
+   "dE_meV_per_atom": -1038.31,
+   "mat_id": "agm003272264",
+   "target": true
+  },
+  {
+   "formula": "PbO",
+   "x": [
+    0.5,
+    0.5
+   ],
+   "dE_meV_per_atom": -1116.57,
+   "mat_id": "agm002176764",
+   "target": false
+  },
+  {
+   "formula": "Pb",
+   "x": [
+    0.0,
+    1.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm002179313",
+   "target": false
+  }
+ ],
+ "tie_lines": [
+  [
+   "O2",
+   "PbO2"
+  ],
+  [
+   "Pb",
+   "PbO"
+  ],
+  [
+   "Pb3O4",
+   "PbO"
+  ],
+  [
+   "Pb3O4",
+   "PbO2"
+  ]
+ ],
+ "target_neighbours": [
+  "PbO",
+  "PbO2"
+ ],
+ "note": ""
+}
