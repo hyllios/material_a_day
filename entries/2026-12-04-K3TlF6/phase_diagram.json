@@ -1,0 +1,227 @@
+{
+ "target": "K3TlF6",
+ "table": "energy_runs_pbe",
+ "corners": [
+  "KF",
+  "TlF3",
+  "TlF"
+ ],
+ "n_system_hull_phases": 18,
+ "phases": [
+  {
+   "formula": "KF",
+   "x": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm003157645",
+   "target": false
+  },
+  {
+   "formula": "K3TlF6",
+   "x": [
+    0.75,
+    0.25,
+    0.0
+   ],
+   "dE_meV_per_atom": -121.43,
+   "mat_id": "agm003568630",
+   "target": true
+  },
+  {
+   "formula": "K2TlF5",
+   "x": [
+    0.666667,
+    0.333333,
+    0.0
+   ],
+   "dE_meV_per_atom": -120.89,
+   "mat_id": "agm005885684",
+   "target": false
+  },
+  {
+   "formula": "KTlF4",
+   "x": [
+    0.5,
+    0.5,
+    0.0
+   ],
+   "dE_meV_per_atom": -106.7,
+   "mat_id": "agm003284773",
+   "target": false
+  },
+  {
+   "formula": "KTl3F6",
+   "x": [
+    0.25,
+    0.25,
+    0.5
+   ],
+   "dE_meV_per_atom": -97.2,
+   "mat_id": "agm006032850",
+   "target": false
+  },
+  {
+   "formula": "TlF3",
+   "x": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm002147921",
+   "target": false
+  },
+  {
+   "formula": "Tl3F7",
+   "x": [
+    0.0,
+    0.666667,
+    0.333333
+   ],
+   "dE_meV_per_atom": -51.28,
+   "mat_id": "agm044207224",
+   "target": false
+  },
+  {
+   "formula": "TlF2",
+   "x": [
+    0.0,
+    0.5,
+    0.5
+   ],
+   "dE_meV_per_atom": -81.99,
+   "mat_id": "agm002209616",
+   "target": false
+  },
+  {
+   "formula": "Tl3F5",
+   "x": [
+    0.0,
+    0.333333,
+    0.666667
+   ],
+   "dE_meV_per_atom": -89.02,
+   "mat_id": "agm101079151",
+   "target": false
+  },
+  {
+   "formula": "Tl2F3",
+   "x": [
+    0.0,
+    0.25,
+    0.75
+   ],
+   "dE_meV_per_atom": -77.57,
+   "mat_id": "agm016308941",
+   "target": false
+  },
+  {
+   "formula": "TlF",
+   "x": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm001923893",
+   "target": false
+  }
+ ],
+ "tie_lines": [
+  [
+   "K2TlF5",
+   "K3TlF6"
+  ],
+  [
+   "K2TlF5",
+   "KTl3F6"
+  ],
+  [
+   "K2TlF5",
+   "KTlF4"
+  ],
+  [
+   "K2TlF5",
+   "Tl3F5"
+  ],
+  [
+   "K3TlF6",
+   "KF"
+  ],
+  [
+   "K3TlF6",
+   "KTl3F6"
+  ],
+  [
+   "K3TlF6",
+   "KTlF4"
+  ],
+  [
+   "K3TlF6",
+   "TlF"
+  ],
+  [
+   "KF",
+   "TlF"
+  ],
+  [
+   "KTl3F6",
+   "Tl2F3"
+  ],
+  [
+   "KTl3F6",
+   "Tl3F5"
+  ],
+  [
+   "KTl3F6",
+   "TlF"
+  ],
+  [
+   "KTlF4",
+   "Tl3F5"
+  ],
+  [
+   "KTlF4",
+   "Tl3F7"
+  ],
+  [
+   "KTlF4",
+   "TlF2"
+  ],
+  [
+   "KTlF4",
+   "TlF3"
+  ],
+  [
+   "Tl2F3",
+   "Tl3F5"
+  ],
+  [
+   "Tl2F3",
+   "TlF"
+  ],
+  [
+   "Tl3F5",
+   "TlF2"
+  ],
+  [
+   "Tl3F7",
+   "TlF2"
+  ],
+  [
+   "Tl3F7",
+   "TlF3"
+  ]
+ ],
+ "target_neighbours": [
+  "K2TlF5",
+  "KF",
+  "KTl3F6",
+  "KTlF4",
+  "TlF"
+ ],
+ "note": ""
+}
