@@ -1,0 +1,246 @@
+{
+ "target": "SrMgB2O5",
+ "table": "energy_runs_pbe",
+ "corners": [
+  "SrO",
+  "MgO",
+  "B2O3"
+ ],
+ "n_system_hull_phases": 25,
+ "phases": [
+  {
+   "formula": "SrO",
+   "x": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm001192057",
+   "target": false
+  },
+  {
+   "formula": "Sr3(BO3)2",
+   "x": [
+    0.75,
+    0.0,
+    0.25
+   ],
+   "dE_meV_per_atom": -293.78,
+   "mat_id": "agm003228539",
+   "target": false
+  },
+  {
+   "formula": "Sr2B2O5",
+   "x": [
+    0.666667,
+    0.0,
+    0.333333
+   ],
+   "dE_meV_per_atom": -284.18,
+   "mat_id": "agm003244518",
+   "target": false
+  },
+  {
+   "formula": "Sr2Mg(BO3)2",
+   "x": [
+    0.5,
+    0.25,
+    0.25
+   ],
+   "dE_meV_per_atom": -240.78,
+   "mat_id": "agm003269699",
+   "target": false
+  },
+  {
+   "formula": "Sr(BO2)2",
+   "x": [
+    0.5,
+    0.0,
+    0.5
+   ],
+   "dE_meV_per_atom": -243.02,
+   "mat_id": "agm003236412",
+   "target": false
+  },
+  {
+   "formula": "SrMgB2O5",
+   "x": [
+    0.333333,
+    0.333333,
+    0.333333
+   ],
+   "dE_meV_per_atom": -203.36,
+   "mat_id": "agm003244562",
+   "target": true
+  },
+  {
+   "formula": "SrB4O7",
+   "x": [
+    0.333333,
+    0.0,
+    0.666667
+   ],
+   "dE_meV_per_atom": -170.94,
+   "mat_id": "agm003229786",
+   "target": false
+  },
+  {
+   "formula": "Sr(B3O5)2",
+   "x": [
+    0.25,
+    0.0,
+    0.75
+   ],
+   "dE_meV_per_atom": -137.04,
+   "mat_id": "agm023217592",
+   "target": false
+  },
+  {
+   "formula": "MgO",
+   "x": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm002176626",
+   "target": false
+  },
+  {
+   "formula": "Mg3(BO3)2",
+   "x": [
+    0.0,
+    0.75,
+    0.25
+   ],
+   "dE_meV_per_atom": -97.74,
+   "mat_id": "agm003228741",
+   "target": false
+  },
+  {
+   "formula": "Mg2B2O5",
+   "x": [
+    0.0,
+    0.666667,
+    0.333333
+   ],
+   "dE_meV_per_atom": -108.36,
+   "mat_id": "agm003244368",
+   "target": false
+  },
+  {
+   "formula": "B2O3",
+   "x": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm081985540",
+   "target": false
+  }
+ ],
+ "tie_lines": [
+  [
+   "B2O3",
+   "Mg2B2O5"
+  ],
+  [
+   "B2O3",
+   "Sr(B3O5)2"
+  ],
+  [
+   "Mg2B2O5",
+   "Mg3(BO3)2"
+  ],
+  [
+   "Mg2B2O5",
+   "Sr(B3O5)2"
+  ],
+  [
+   "Mg2B2O5",
+   "Sr(BO2)2"
+  ],
+  [
+   "Mg2B2O5",
+   "SrB4O7"
+  ],
+  [
+   "Mg2B2O5",
+   "SrMgB2O5"
+  ],
+  [
+   "Mg3(BO3)2",
+   "MgO"
+  ],
+  [
+   "Mg3(BO3)2",
+   "Sr2Mg(BO3)2"
+  ],
+  [
+   "Mg3(BO3)2",
+   "SrMgB2O5"
+  ],
+  [
+   "MgO",
+   "Sr2Mg(BO3)2"
+  ],
+  [
+   "MgO",
+   "Sr3(BO3)2"
+  ],
+  [
+   "MgO",
+   "SrO"
+  ],
+  [
+   "Sr(B3O5)2",
+   "SrB4O7"
+  ],
+  [
+   "Sr(BO2)2",
+   "Sr2B2O5"
+  ],
+  [
+   "Sr(BO2)2",
+   "SrB4O7"
+  ],
+  [
+   "Sr(BO2)2",
+   "SrMgB2O5"
+  ],
+  [
+   "Sr2B2O5",
+   "Sr2Mg(BO3)2"
+  ],
+  [
+   "Sr2B2O5",
+   "Sr3(BO3)2"
+  ],
+  [
+   "Sr2B2O5",
+   "SrMgB2O5"
+  ],
+  [
+   "Sr2Mg(BO3)2",
+   "Sr3(BO3)2"
+  ],
+  [
+   "Sr2Mg(BO3)2",
+   "SrMgB2O5"
+  ],
+  [
+   "Sr3(BO3)2",
+   "SrO"
+  ]
+ ],
+ "target_neighbours": [
+  "Mg2B2O5",
+  "Mg3(BO3)2",
+  "Sr(BO2)2",
+  "Sr2B2O5",
+  "Sr2Mg(BO3)2"
+ ],
+ "note": ""
+}

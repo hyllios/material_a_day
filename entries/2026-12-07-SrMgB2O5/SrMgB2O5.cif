@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_SrMgB2O5
+_symmetry_space_group_name_H-M   P2_1/c
+_cell_length_a   6.59597040
+_cell_length_b   5.37981646
+_cell_length_c   12.10937674
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   102.32139776
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   14
+_chemical_formula_structural   SrMgB2O5
+_chemical_formula_sum   'Sr4 Mg4 B8 O20'
+_cell_volume   419.80477552
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  '-x, -y, -z'
+  3  '-x, y+1/2, -z+1/2'
+  4  'x, -y+1/2, z+1/2'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  4  0.18336668  0.10795700  0.18907025  1
+  Mg  Mg1  4  0.34563799  0.58065775  0.39342640  1
+  B  B2  4  0.18139347  0.08560950  0.43099523  1
+  B  B3  4  0.35511299  0.63351929  0.11651723  1
+  O  O4  4  0.12888596  0.18628939  0.88272247  1
+  O  O5  4  0.15183225  0.62689560  0.86810397  1
+  O  O6  4  0.27748923  0.07795764  0.54806480  1
+  O  O7  4  0.37996342  0.60111039  0.22959469  1
+  O  O8  4  0.39777768  0.64897112  0.56592439  1
