@@ -1,0 +1,455 @@
+{
+ "target": "GdSnPt",
+ "table": "energy_runs_pbe",
+ "corners": [
+  "Gd",
+  "Pt",
+  "Sn"
+ ],
+ "n_system_hull_phases": 22,
+ "phases": [
+  {
+   "formula": "Gd",
+   "x": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm002151957",
+   "target": false
+  },
+  {
+   "formula": "Gd3Pt",
+   "x": [
+    0.75,
+    0.25,
+    0.0
+   ],
+   "dE_meV_per_atom": -672.7,
+   "mat_id": "agm003220393",
+   "target": false
+  },
+  {
+   "formula": "Gd3Sn",
+   "x": [
+    0.75,
+    0.0,
+    0.25
+   ],
+   "dE_meV_per_atom": -459.74,
+   "mat_id": "agm001828065",
+   "target": false
+  },
+  {
+   "formula": "Gd2Pt",
+   "x": [
+    0.666667,
+    0.333333,
+    0.0
+   ],
+   "dE_meV_per_atom": -885.21,
+   "mat_id": "agm002151961",
+   "target": false
+  },
+  {
+   "formula": "GdPt",
+   "x": [
+    0.5,
+    0.5,
+    0.0
+   ],
+   "dE_meV_per_atom": -1223.29,
+   "mat_id": "agm003263300",
+   "target": false
+  },
+  {
+   "formula": "GdSn",
+   "x": [
+    0.5,
+    0.0,
+    0.5
+   ],
+   "dE_meV_per_atom": -743.95,
+   "mat_id": "agm001418287",
+   "target": false
+  },
+  {
+   "formula": "Gd3Pt5",
+   "x": [
+    0.375,
+    0.625,
+    0.0
+   ],
+   "dE_meV_per_atom": -1143.76,
+   "mat_id": "agm084940929",
+   "target": false
+  },
+  {
+   "formula": "GdPt2",
+   "x": [
+    0.333333,
+    0.666667,
+    0.0
+   ],
+   "dE_meV_per_atom": -1095.76,
+   "mat_id": "agm081298311",
+   "target": false
+  },
+  {
+   "formula": "GdSnPt",
+   "x": [
+    0.333333,
+    0.333333,
+    0.333333
+   ],
+   "dE_meV_per_atom": -1077.4,
+   "mat_id": "agm002189281",
+   "target": true
+  },
+  {
+   "formula": "GdSn2",
+   "x": [
+    0.333333,
+    0.0,
+    0.666667
+   ],
+   "dE_meV_per_atom": -607.36,
+   "mat_id": "agm002243211",
+   "target": false
+  },
+  {
+   "formula": "Gd3Sn7",
+   "x": [
+    0.3,
+    0.0,
+    0.7
+   ],
+   "dE_meV_per_atom": -561.49,
+   "mat_id": "agm091643720",
+   "target": false
+  },
+  {
+   "formula": "GdPt3",
+   "x": [
+    0.25,
+    0.75,
+    0.0
+   ],
+   "dE_meV_per_atom": -936.68,
+   "mat_id": "agm001830507",
+   "target": false
+  },
+  {
+   "formula": "GdSnPt2",
+   "x": [
+    0.25,
+    0.5,
+    0.25
+   ],
+   "dE_meV_per_atom": -970.04,
+   "mat_id": "agm003269332",
+   "target": false
+  },
+  {
+   "formula": "GdSn3",
+   "x": [
+    0.25,
+    0.0,
+    0.75
+   ],
+   "dE_meV_per_atom": -486.19,
+   "mat_id": "agm001829952",
+   "target": false
+  },
+  {
+   "formula": "GdPt5",
+   "x": [
+    0.166667,
+    0.833333,
+    0.0
+   ],
+   "dE_meV_per_atom": -692.36,
+   "mat_id": "agm002213969",
+   "target": false
+  },
+  {
+   "formula": "Pt",
+   "x": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm003277942",
+   "target": false
+  },
+  {
+   "formula": "SnPt3",
+   "x": [
+    0.0,
+    0.75,
+    0.25
+   ],
+   "dE_meV_per_atom": -371.36,
+   "mat_id": "agm001829914",
+   "target": false
+  },
+  {
+   "formula": "SnPt",
+   "x": [
+    0.0,
+    0.5,
+    0.5
+   ],
+   "dE_meV_per_atom": -571.92,
+   "mat_id": "agm003283189",
+   "target": false
+  },
+  {
+   "formula": "Sn3Pt2",
+   "x": [
+    0.0,
+    0.4,
+    0.6
+   ],
+   "dE_meV_per_atom": -499.66,
+   "mat_id": "agm003206588",
+   "target": false
+  },
+  {
+   "formula": "Sn2Pt",
+   "x": [
+    0.0,
+    0.333333,
+    0.666667
+   ],
+   "dE_meV_per_atom": -448.78,
+   "mat_id": "agm002382967",
+   "target": false
+  },
+  {
+   "formula": "Sn4Pt",
+   "x": [
+    0.0,
+    0.2,
+    0.8
+   ],
+   "dE_meV_per_atom": -276.96,
+   "mat_id": "agm003206589",
+   "target": false
+  },
+  {
+   "formula": "Sn",
+   "x": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm003157492",
+   "target": false
+  }
+ ],
+ "tie_lines": [
+  [
+   "Gd",
+   "Gd2Pt"
+  ],
+  [
+   "Gd",
+   "Gd3Pt"
+  ],
+  [
+   "Gd",
+   "Gd3Sn"
+  ],
+  [
+   "Gd2Pt",
+   "Gd3Pt"
+  ],
+  [
+   "Gd2Pt",
+   "Gd3Sn"
+  ],
+  [
+   "Gd2Pt",
+   "GdPt"
+  ],
+  [
+   "Gd2Pt",
+   "GdSn"
+  ],
+  [
+   "Gd3Pt",
+   "Gd3Sn"
+  ],
+  [
+   "Gd3Pt5",
+   "GdPt"
+  ],
+  [
+   "Gd3Pt5",
+   "GdPt2"
+  ],
+  [
+   "Gd3Pt5",
+   "GdPt3"
+  ],
+  [
+   "Gd3Pt5",
+   "GdSnPt"
+  ],
+  [
+   "Gd3Sn",
+   "GdSn"
+  ],
+  [
+   "Gd3Sn7",
+   "GdSn2"
+  ],
+  [
+   "Gd3Sn7",
+   "GdSn3"
+  ],
+  [
+   "Gd3Sn7",
+   "GdSnPt"
+  ],
+  [
+   "GdPt",
+   "GdSn"
+  ],
+  [
+   "GdPt",
+   "GdSnPt"
+  ],
+  [
+   "GdPt2",
+   "GdPt3"
+  ],
+  [
+   "GdPt2",
+   "GdSnPt"
+  ],
+  [
+   "GdPt2",
+   "GdSnPt2"
+  ],
+  [
+   "GdPt2",
+   "SnPt"
+  ],
+  [
+   "GdPt3",
+   "GdPt5"
+  ],
+  [
+   "GdPt3",
+   "SnPt"
+  ],
+  [
+   "GdPt5",
+   "Pt"
+  ],
+  [
+   "GdPt5",
+   "SnPt"
+  ],
+  [
+   "GdPt5",
+   "SnPt3"
+  ],
+  [
+   "GdSn",
+   "GdSn2"
+  ],
+  [
+   "GdSn",
+   "GdSnPt"
+  ],
+  [
+   "GdSn2",
+   "GdSnPt"
+  ],
+  [
+   "GdSn3",
+   "GdSnPt"
+  ],
+  [
+   "GdSn3",
+   "Sn"
+  ],
+  [
+   "GdSn3",
+   "Sn4Pt"
+  ],
+  [
+   "GdSnPt",
+   "GdSnPt2"
+  ],
+  [
+   "GdSnPt",
+   "Sn2Pt"
+  ],
+  [
+   "GdSnPt",
+   "Sn3Pt2"
+  ],
+  [
+   "GdSnPt",
+   "Sn4Pt"
+  ],
+  [
+   "GdSnPt",
+   "SnPt"
+  ],
+  [
+   "GdSnPt2",
+   "SnPt"
+  ],
+  [
+   "Pt",
+   "SnPt3"
+  ],
+  [
+   "Sn",
+   "Sn4Pt"
+  ],
+  [
+   "Sn2Pt",
+   "Sn3Pt2"
+  ],
+  [
+   "Sn2Pt",
+   "Sn4Pt"
+  ],
+  [
+   "Sn2Pt",
+   "SnPt"
+  ],
+  [
+   "Sn3Pt2",
+   "SnPt"
+  ],
+  [
+   "SnPt",
+   "SnPt3"
+  ]
+ ],
+ "target_neighbours": [
+  "Gd3Pt5",
+  "Gd3Sn7",
+  "GdPt",
+  "GdPt2",
+  "GdSn",
+  "GdSn2",
+  "GdSn3",
+  "GdSnPt2",
+  "Sn2Pt",
+  "Sn3Pt2",
+  "Sn4Pt",
+  "SnPt"
+ ],
+ "note": ""
+}
