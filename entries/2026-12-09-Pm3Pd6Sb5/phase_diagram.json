@@ -1,0 +1,528 @@
+{
+ "target": "Pm3Sb5Pd6",
+ "table": "energy_runs_pbe",
+ "corners": [
+  "Pd",
+  "Pm",
+  "Sb"
+ ],
+ "n_system_hull_phases": 25,
+ "phases": [
+  {
+   "formula": "Pd",
+   "x": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm003277906",
+   "target": false
+  },
+  {
+   "formula": "SbPd7",
+   "x": [
+    0.875,
+    0.0,
+    0.125
+   ],
+   "dE_meV_per_atom": -239.08,
+   "mat_id": "agm014829289",
+   "target": false
+  },
+  {
+   "formula": "SbPd6",
+   "x": [
+    0.857143,
+    0.0,
+    0.142857
+   ],
+   "dE_meV_per_atom": -269.28,
+   "mat_id": "agm109332592",
+   "target": false
+  },
+  {
+   "formula": "PmPd5",
+   "x": [
+    0.833333,
+    0.166667,
+    0.0
+   ],
+   "dE_meV_per_atom": -494.23,
+   "mat_id": "agm146515128",
+   "target": false
+  },
+  {
+   "formula": "SbPd5",
+   "x": [
+    0.833333,
+    0.0,
+    0.166667
+   ],
+   "dE_meV_per_atom": -304.53,
+   "mat_id": "agm002179586",
+   "target": false
+  },
+  {
+   "formula": "PmPd3",
+   "x": [
+    0.75,
+    0.25,
+    0.0
+   ],
+   "dE_meV_per_atom": -719.1,
+   "mat_id": "agm001828930",
+   "target": false
+  },
+  {
+   "formula": "Sb7Pd20",
+   "x": [
+    0.740741,
+    0.0,
+    0.259259
+   ],
+   "dE_meV_per_atom": -423.63,
+   "mat_id": "agm003234664",
+   "target": false
+  },
+  {
+   "formula": "Sb3Pd8",
+   "x": [
+    0.727273,
+    0.0,
+    0.272727
+   ],
+   "dE_meV_per_atom": -435.48,
+   "mat_id": "agm003277921",
+   "target": false
+  },
+  {
+   "formula": "Pm4SbPd12",
+   "x": [
+    0.705882,
+    0.235294,
+    0.058824
+   ],
+   "dE_meV_per_atom": -763.54,
+   "mat_id": "agm084576078",
+   "target": false
+  },
+  {
+   "formula": "SbPd2",
+   "x": [
+    0.666667,
+    0.0,
+    0.333333
+   ],
+   "dE_meV_per_atom": -438.33,
+   "mat_id": "agm003209091",
+   "target": false
+  },
+  {
+   "formula": "Pm2(SbPd3)3",
+   "x": [
+    0.642857,
+    0.142857,
+    0.214286
+   ],
+   "dE_meV_per_atom": -694.41,
+   "mat_id": "agm029580833",
+   "target": false
+  },
+  {
+   "formula": "Pm3Pd5",
+   "x": [
+    0.625,
+    0.375,
+    0.0
+   ],
+   "dE_meV_per_atom": -784.63,
+   "mat_id": "agm009636464",
+   "target": false
+  },
+  {
+   "formula": "PmPd",
+   "x": [
+    0.5,
+    0.5,
+    0.0
+   ],
+   "dE_meV_per_atom": -794.78,
+   "mat_id": "agm001417259",
+   "target": false
+  },
+  {
+   "formula": "SbPd",
+   "x": [
+    0.5,
+    0.0,
+    0.5
+   ],
+   "dE_meV_per_atom": -432.83,
+   "mat_id": "agm003277904",
+   "target": false
+  },
+  {
+   "formula": "Pm3Sb5Pd6",
+   "x": [
+    0.428571,
+    0.214286,
+    0.357143
+   ],
+   "dE_meV_per_atom": -857.32,
+   "mat_id": "agm005714207",
+   "target": true
+  },
+  {
+   "formula": "PmSbPd",
+   "x": [
+    0.333333,
+    0.333333,
+    0.333333
+   ],
+   "dE_meV_per_atom": -1027.81,
+   "mat_id": "agm001271956",
+   "target": false
+  },
+  {
+   "formula": "Sb2Pd",
+   "x": [
+    0.333333,
+    0.0,
+    0.666667
+   ],
+   "dE_meV_per_atom": -336.49,
+   "mat_id": "agm003211377",
+   "target": false
+  },
+  {
+   "formula": "Pm7Pd3",
+   "x": [
+    0.3,
+    0.7,
+    0.0
+   ],
+   "dE_meV_per_atom": -547.01,
+   "mat_id": "agm005535721",
+   "target": false
+  },
+  {
+   "formula": "Pm3Pd",
+   "x": [
+    0.25,
+    0.75,
+    0.0
+   ],
+   "dE_meV_per_atom": -479.54,
+   "mat_id": "agm069509728",
+   "target": false
+  },
+  {
+   "formula": "PmSb2Pd",
+   "x": [
+    0.25,
+    0.25,
+    0.5
+   ],
+   "dE_meV_per_atom": -820.01,
+   "mat_id": "agm003631816",
+   "target": false
+  },
+  {
+   "formula": "Pm",
+   "x": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm082696597",
+   "target": false
+  },
+  {
+   "formula": "Pm5Sb3",
+   "x": [
+    0.0,
+    0.625,
+    0.375
+   ],
+   "dE_meV_per_atom": -1077.68,
+   "mat_id": "agm003290949",
+   "target": false
+  },
+  {
+   "formula": "PmSb",
+   "x": [
+    0.0,
+    0.5,
+    0.5
+   ],
+   "dE_meV_per_atom": -1018.47,
+   "mat_id": "agm001192333",
+   "target": false
+  },
+  {
+   "formula": "PmSb2",
+   "x": [
+    0.0,
+    0.333333,
+    0.666667
+   ],
+   "dE_meV_per_atom": -832.82,
+   "mat_id": "agm003295691",
+   "target": false
+  },
+  {
+   "formula": "Sb",
+   "x": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm003157733",
+   "target": false
+  }
+ ],
+ "tie_lines": [
+  [
+   "Pd",
+   "PmPd5"
+  ],
+  [
+   "Pd",
+   "SbPd5"
+  ],
+  [
+   "Pd",
+   "SbPd6"
+  ],
+  [
+   "Pd",
+   "SbPd7"
+  ],
+  [
+   "Pm",
+   "Pm3Pd"
+  ],
+  [
+   "Pm",
+   "Pm5Sb3"
+  ],
+  [
+   "Pm",
+   "Pm7Pd3"
+  ],
+  [
+   "Pm2(SbPd3)3",
+   "Pm3Sb5Pd6"
+  ],
+  [
+   "Pm2(SbPd3)3",
+   "Pm4SbPd12"
+  ],
+  [
+   "Pm2(SbPd3)3",
+   "PmSbPd"
+  ],
+  [
+   "Pm2(SbPd3)3",
+   "Sb3Pd8"
+  ],
+  [
+   "Pm3Pd",
+   "Pm5Sb3"
+  ],
+  [
+   "Pm3Pd",
+   "Pm7Pd3"
+  ],
+  [
+   "Pm3Pd5",
+   "Pm4SbPd12"
+  ],
+  [
+   "Pm3Pd5",
+   "PmPd"
+  ],
+  [
+   "Pm3Pd5",
+   "PmPd3"
+  ],
+  [
+   "Pm3Pd5",
+   "PmSbPd"
+  ],
+  [
+   "Pm3Sb5Pd6",
+   "PmSb2"
+  ],
+  [
+   "Pm3Sb5Pd6",
+   "PmSb2Pd"
+  ],
+  [
+   "Pm3Sb5Pd6",
+   "PmSbPd"
+  ],
+  [
+   "Pm3Sb5Pd6",
+   "Sb2Pd"
+  ],
+  [
+   "Pm3Sb5Pd6",
+   "Sb3Pd8"
+  ],
+  [
+   "Pm3Sb5Pd6",
+   "SbPd"
+  ],
+  [
+   "Pm3Sb5Pd6",
+   "SbPd2"
+  ],
+  [
+   "Pm4SbPd12",
+   "PmPd3"
+  ],
+  [
+   "Pm4SbPd12",
+   "PmSbPd"
+  ],
+  [
+   "Pm4SbPd12",
+   "Sb3Pd8"
+  ],
+  [
+   "Pm4SbPd12",
+   "Sb7Pd20"
+  ],
+  [
+   "Pm4SbPd12",
+   "SbPd5"
+  ],
+  [
+   "Pm5Sb3",
+   "Pm7Pd3"
+  ],
+  [
+   "Pm5Sb3",
+   "PmPd"
+  ],
+  [
+   "Pm5Sb3",
+   "PmSb"
+  ],
+  [
+   "Pm5Sb3",
+   "PmSbPd"
+  ],
+  [
+   "Pm7Pd3",
+   "PmPd"
+  ],
+  [
+   "PmPd",
+   "PmSbPd"
+  ],
+  [
+   "PmPd3",
+   "PmPd5"
+  ],
+  [
+   "PmPd3",
+   "SbPd5"
+  ],
+  [
+   "PmPd3",
+   "SbPd6"
+  ],
+  [
+   "PmPd5",
+   "SbPd6"
+  ],
+  [
+   "PmPd5",
+   "SbPd7"
+  ],
+  [
+   "PmSb",
+   "PmSb2"
+  ],
+  [
+   "PmSb",
+   "PmSbPd"
+  ],
+  [
+   "PmSb2",
+   "PmSb2Pd"
+  ],
+  [
+   "PmSb2",
+   "PmSbPd"
+  ],
+  [
+   "PmSb2",
+   "Sb"
+  ],
+  [
+   "PmSb2",
+   "Sb2Pd"
+  ],
+  [
+   "PmSb2Pd",
+   "Sb2Pd"
+  ],
+  [
+   "Sb",
+   "Sb2Pd"
+  ],
+  [
+   "Sb2Pd",
+   "SbPd"
+  ],
+  [
+   "Sb3Pd8",
+   "Sb7Pd20"
+  ],
+  [
+   "Sb3Pd8",
+   "SbPd"
+  ],
+  [
+   "Sb3Pd8",
+   "SbPd2"
+  ],
+  [
+   "Sb3Pd8",
+   "SbPd5"
+  ],
+  [
+   "Sb7Pd20",
+   "SbPd5"
+  ],
+  [
+   "SbPd",
+   "SbPd2"
+  ],
+  [
+   "SbPd5",
+   "SbPd6"
+  ],
+  [
+   "SbPd6",
+   "SbPd7"
+  ]
+ ],
+ "target_neighbours": [
+  "Pm2(SbPd3)3",
+  "PmSb2",
+  "PmSb2Pd",
+  "PmSbPd",
+  "Sb2Pd",
+  "Sb3Pd8",
+  "SbPd",
+  "SbPd2"
+ ],
+ "note": ""
+}
