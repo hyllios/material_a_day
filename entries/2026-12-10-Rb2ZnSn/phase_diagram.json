@@ -1,0 +1,188 @@
+{
+ "target": "Rb2ZnSn",
+ "table": "energy_runs_pbe",
+ "corners": [
+  "Rb",
+  "Sn",
+  "Zn"
+ ],
+ "n_system_hull_phases": 9,
+ "phases": [
+  {
+   "formula": "Rb",
+   "x": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm010203482",
+   "target": false
+  },
+  {
+   "formula": "RbSn",
+   "x": [
+    0.5,
+    0.5,
+    0.0
+   ],
+   "dE_meV_per_atom": -209.91,
+   "mat_id": "agm008028355",
+   "target": false
+  },
+  {
+   "formula": "Rb2ZnSn",
+   "x": [
+    0.5,
+    0.25,
+    0.25
+   ],
+   "dE_meV_per_atom": -164.19,
+   "mat_id": "agm002324937",
+   "target": true
+  },
+  {
+   "formula": "RbSn2",
+   "x": [
+    0.333333,
+    0.666667,
+    0.0
+   ],
+   "dE_meV_per_atom": -226.84,
+   "mat_id": "agm010125724",
+   "target": false
+  },
+  {
+   "formula": "RbSn4",
+   "x": [
+    0.2,
+    0.8,
+    0.0
+   ],
+   "dE_meV_per_atom": -138.41,
+   "mat_id": "agm002180272",
+   "target": false
+  },
+  {
+   "formula": "RbZnSn3",
+   "x": [
+    0.2,
+    0.6,
+    0.2
+   ],
+   "dE_meV_per_atom": -140.68,
+   "mat_id": "agm005725385",
+   "target": false
+  },
+  {
+   "formula": "RbZn13",
+   "x": [
+    0.071429,
+    0.0,
+    0.928571
+   ],
+   "dE_meV_per_atom": -45.0,
+   "mat_id": "agm003237497",
+   "target": false
+  },
+  {
+   "formula": "Sn",
+   "x": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm003157492",
+   "target": false
+  },
+  {
+   "formula": "Zn",
+   "x": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm002192900",
+   "target": false
+  }
+ ],
+ "tie_lines": [
+  [
+   "Rb",
+   "Rb2ZnSn"
+  ],
+  [
+   "Rb",
+   "RbSn"
+  ],
+  [
+   "Rb",
+   "RbZn13"
+  ],
+  [
+   "Rb2ZnSn",
+   "RbSn"
+  ],
+  [
+   "Rb2ZnSn",
+   "RbSn2"
+  ],
+  [
+   "Rb2ZnSn",
+   "RbZn13"
+  ],
+  [
+   "RbSn",
+   "RbSn2"
+  ],
+  [
+   "RbSn2",
+   "RbSn4"
+  ],
+  [
+   "RbSn2",
+   "RbZn13"
+  ],
+  [
+   "RbSn2",
+   "RbZnSn3"
+  ],
+  [
+   "RbSn2",
+   "Zn"
+  ],
+  [
+   "RbSn4",
+   "RbZnSn3"
+  ],
+  [
+   "RbSn4",
+   "Sn"
+  ],
+  [
+   "RbZn13",
+   "Zn"
+  ],
+  [
+   "RbZnSn3",
+   "Sn"
+  ],
+  [
+   "RbZnSn3",
+   "Zn"
+  ],
+  [
+   "Sn",
+   "Zn"
+  ]
+ ],
+ "target_neighbours": [
+  "Rb",
+  "RbSn",
+  "RbSn2",
+  "RbZn13"
+ ],
+ "note": ""
+}
