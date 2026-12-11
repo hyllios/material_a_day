@@ -1,0 +1,32 @@
+{
+ "source": "/home/users/marqumln/nas-data-001/espresso/agm",
+ "method": "Quantum ESPRESSO, DFPT, PBEsol",
+ "n_runs": 94288,
+ "exact": [
+  {
+   "mat_id": "agm003128371",
+   "kind": "semi",
+   "run": "batch-semi/semi/O3KNb_agm003128371",
+   "spacegroup": 160,
+   "conventional_cell": [
+    5.656,
+    5.656,
+    6.946,
+    90.0,
+    90.0,
+    120.0
+   ],
+   "nsites_primitive": 5,
+   "phonon_max_cm1": 897.3,
+   "phonon_min_cm1": -2.7,
+   "files": [
+    "el-bs.pdf",
+    "geo_opt.cif",
+    "matdyn.dos",
+    "ph-bs.pdf"
+   ]
+  }
+ ],
+ "same_composition": [],
+ "experiment": []
+}

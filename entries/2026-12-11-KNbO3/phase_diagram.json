@@ -1,0 +1,207 @@
+{
+ "target": "KNbO3",
+ "table": "energy_runs_pbe",
+ "corners": [
+  "K2O",
+  "Nb2O5",
+  "NbO"
+ ],
+ "n_system_hull_phases": 22,
+ "phases": [
+  {
+   "formula": "K2O",
+   "x": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm002176596",
+   "target": false
+  },
+  {
+   "formula": "K3NbO4",
+   "x": [
+    0.75,
+    0.25,
+    0.0
+   ],
+   "dE_meV_per_atom": -487.74,
+   "mat_id": "agm003555788",
+   "target": false
+  },
+  {
+   "formula": "KNbO3",
+   "x": [
+    0.5,
+    0.5,
+    0.0
+   ],
+   "dE_meV_per_atom": -361.66,
+   "mat_id": "agm003128371",
+   "target": true
+  },
+  {
+   "formula": "KNb3O8",
+   "x": [
+    0.25,
+    0.75,
+    0.0
+   ],
+   "dE_meV_per_atom": -182.46,
+   "mat_id": "agm003232818",
+   "target": false
+  },
+  {
+   "formula": "KNb4O6",
+   "x": [
+    0.125,
+    0.125,
+    0.75
+   ],
+   "dE_meV_per_atom": -190.67,
+   "mat_id": "agm006063957",
+   "target": false
+  },
+  {
+   "formula": "KNb13O33",
+   "x": [
+    0.071429,
+    0.928571,
+    0.0
+   ],
+   "dE_meV_per_atom": -52.36,
+   "mat_id": "agm005281279",
+   "target": false
+  },
+  {
+   "formula": "KNb10O18",
+   "x": [
+    0.0625,
+    0.3125,
+    0.625
+   ],
+   "dE_meV_per_atom": -124.01,
+   "mat_id": "agm008009160",
+   "target": false
+  },
+  {
+   "formula": "Nb2O5",
+   "x": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm079090031",
+   "target": false
+  },
+  {
+   "formula": "NbO2",
+   "x": [
+    0.0,
+    0.5,
+    0.5
+   ],
+   "dE_meV_per_atom": -35.24,
+   "mat_id": "agm005235488",
+   "target": false
+  },
+  {
+   "formula": "NbO",
+   "x": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm003201841",
+   "target": false
+  }
+ ],
+ "tie_lines": [
+  [
+   "K2O",
+   "K3NbO4"
+  ],
+  [
+   "K2O",
+   "NbO"
+  ],
+  [
+   "K3NbO4",
+   "KNb4O6"
+  ],
+  [
+   "K3NbO4",
+   "KNbO3"
+  ],
+  [
+   "K3NbO4",
+   "NbO"
+  ],
+  [
+   "KNb10O18",
+   "KNb13O33"
+  ],
+  [
+   "KNb10O18",
+   "KNb3O8"
+  ],
+  [
+   "KNb10O18",
+   "KNb4O6"
+  ],
+  [
+   "KNb10O18",
+   "KNbO3"
+  ],
+  [
+   "KNb10O18",
+   "NbO"
+  ],
+  [
+   "KNb10O18",
+   "NbO2"
+  ],
+  [
+   "KNb13O33",
+   "KNb3O8"
+  ],
+  [
+   "KNb13O33",
+   "Nb2O5"
+  ],
+  [
+   "KNb13O33",
+   "NbO2"
+  ],
+  [
+   "KNb3O8",
+   "KNbO3"
+  ],
+  [
+   "KNb4O6",
+   "KNbO3"
+  ],
+  [
+   "KNb4O6",
+   "NbO"
+  ],
+  [
+   "Nb2O5",
+   "NbO2"
+  ],
+  [
+   "NbO",
+   "NbO2"
+  ]
+ ],
+ "target_neighbours": [
+  "K3NbO4",
+  "KNb10O18",
+  "KNb3O8",
+  "KNb4O6"
+ ],
+ "note": ""
+}
