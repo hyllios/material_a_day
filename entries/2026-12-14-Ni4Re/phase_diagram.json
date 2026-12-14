@@ -1,0 +1,70 @@
+{
+ "target": "ReNi4",
+ "table": "energy_runs_pbe",
+ "corners": [
+  "Ni",
+  "Re"
+ ],
+ "n_system_hull_phases": 4,
+ "phases": [
+  {
+   "formula": "Ni",
+   "x": [
+    1.0,
+    0.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm003157142",
+   "target": false
+  },
+  {
+   "formula": "ReNi4",
+   "x": [
+    0.8,
+    0.2
+   ],
+   "dE_meV_per_atom": -57.4,
+   "mat_id": "agm003193285",
+   "target": true
+  },
+  {
+   "formula": "Re3Ni",
+   "x": [
+    0.25,
+    0.75
+   ],
+   "dE_meV_per_atom": -104.98,
+   "mat_id": "agm003264340",
+   "target": false
+  },
+  {
+   "formula": "Re",
+   "x": [
+    0.0,
+    1.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm002180347",
+   "target": false
+  }
+ ],
+ "tie_lines": [
+  [
+   "Ni",
+   "ReNi4"
+  ],
+  [
+   "Re",
+   "Re3Ni"
+  ],
+  [
+   "Re3Ni",
+   "ReNi4"
+  ]
+ ],
+ "target_neighbours": [
+  "Ni",
+  "Re3Ni"
+ ],
+ "note": ""
+}
