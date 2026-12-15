@@ -1,0 +1,444 @@
+{
+ "agm001074224": {
+  "formula": "Ba2ZrO4",
+  "gaps": {
+   "pbe": {
+    "formula": "Ba2ZrO4",
+    "spg": 139,
+    "band_gap_ind": 3.0828,
+    "band_gap_dir": 3.2104,
+    "total_mag": 0.0,
+    "dos_ef": 0.0
+   },
+   "scan": {
+    "formula": "Ba2ZrO4",
+    "spg": 139,
+    "band_gap_ind": 3.612,
+    "band_gap_dir": 3.7423,
+    "total_mag": 5e-06,
+    "dos_ef": 0.0
+   }
+  },
+  "dielectric": {
+   "eps_inf_tensor": [
+    [
+     4.428,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     4.428,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     4.566
+    ]
+   ],
+   "eps_inf_principal": [
+    4.428,
+    4.428,
+    4.566
+   ],
+   "eps_inf_without_local_fields": [
+    4.583,
+    4.583,
+    4.851
+   ],
+   "eps_inf_avg": 4.474,
+   "refractive_index": 2.115,
+   "born_principal": {
+    "Ba": {
+     "min": 2.53,
+     "max": 3.01,
+     "mean_trace_third": 2.69
+    },
+    "Zr": {
+     "min": 5.19,
+     "max": 5.91,
+     "mean_trace_third": 5.67
+    },
+    "O": {
+     "min": -4.69,
+     "max": -1.77,
+     "mean_trace_third": -2.76
+    }
+   },
+   "piezo_clamped_ion_max": 0.0,
+   "asr_violation": 2e-08
+  },
+  "transport_pbe": {
+   "gap_from_edges_eV": 3.073,
+   "m_dos_electron": 1.11,
+   "m_dos_hole": 7.16,
+   "branch_point_minus_vbm_eV": 1.153,
+   "bpe_window_ok": true,
+   "nkpts_irr": 169,
+   "grid": [
+    {
+     "t_k": 300.0,
+     "carrier": "n",
+     "n_target": 1e+18,
+     "s_mean_uvk": -498.4024,
+     "s_uvk": [
+      -530.5,
+      -529.8,
+      -434.9
+     ],
+     "sigma_tau_mean": 4.624344499741527e+16,
+     "pf_tau": 11487100628.456396,
+     "m_cond": 0.60239,
+     "bipolar_risk": false
+    },
+    {
+     "t_k": 300.0,
+     "carrier": "n",
+     "n_target": 1e+19,
+     "s_mean_uvk": -301.3147,
+     "s_uvk": [
+      -333.3,
+      -332.6,
+      -238.1
+     ],
+     "sigma_tau_mean": 4.592066016943519e+17,
+     "pf_tau": 41691617288.83982,
+     "m_cond": 0.6023562,
+     "bipolar_risk": false
+    },
+    {
+     "t_k": 300.0,
+     "carrier": "n",
+     "n_target": 1e+20,
+     "s_mean_uvk": -108.8047,
+     "s_uvk": [
+      -135.7,
+      -135.3,
+      -55.3
+     ],
+     "sigma_tau_mean": 4.84058669886665e+18,
+     "pf_tau": 57305108898.340836,
+     "m_cond": 0.59913385,
+     "bipolar_risk": false
+    },
+    {
+     "t_k": 300.0,
+     "carrier": "n",
+     "n_target": 1e+21,
+     "s_mean_uvk": -74.82397,
+     "s_uvk": [
+      -200.0,
+      -13.7,
+      -10.9
+     ],
+     "sigma_tau_mean": 4.170225190522678e+19,
+     "pf_tau": 233475310201.7122,
+     "m_cond": 0.6734392,
+     "bipolar_risk": false
+    },
+    {
+     "t_k": 600.0,
+     "carrier": "n",
+     "n_target": 1e+18,
+     "s_mean_uvk": -567.70447,
+     "s_uvk": [
+      -592.3,
+      -592.1,
+      -518.8
+     ],
+     "sigma_tau_mean": 4.582861651967232e+16,
+     "pf_tau": 14770028377.010208,
+     "m_cond": 0.5986501,
+     "bipolar_risk": false
+    },
+    {
+     "t_k": 600.0,
+     "carrier": "n",
+     "n_target": 1e+19,
+     "s_mean_uvk": -367.4977,
+     "s_uvk": [
+      -391.1,
+      -391.0,
+      -320.4
+     ],
+     "sigma_tau_mean": 4.7311350604653536e+17,
+     "pf_tau": 63896137540.88656,
+     "m_cond": 0.59850645,
+     "bipolar_risk": false
+    },
+    {
+     "t_k": 600.0,
+     "carrier": "n",
+     "n_target": 1e+20,
+     "s_mean_uvk": -177.41248,
+     "s_uvk": [
+      -194.1,
+      -194.1,
+      -144.0
+     ],
+     "sigma_tau_mean": 4.680978641133807e+18,
+     "pf_tau": 147334674600.58282,
+     "m_cond": 0.5972616,
+     "bipolar_risk": false
+    },
+    {
+     "t_k": 600.0,
+     "carrier": "n",
+     "n_target": 1e+21,
+     "s_mean_uvk": -124.68037,
+     "s_uvk": [
+      -307.5,
+      -33.3,
+      -33.2
+     ],
+     "sigma_tau_mean": 4.107623815296928e+19,
+     "pf_tau": 638538096475.42,
+     "m_cond": 0.686859,
+     "bipolar_risk": false
+    },
+    {
+     "t_k": 900.0,
+     "carrier": "n",
+     "n_target": 1e+18,
+     "s_mean_uvk": -668.73846,
+     "s_uvk": [
+      -758.2,
+      -624.0,
+      -624.0
+     ],
+     "sigma_tau_mean": 4.631161072505436e+16,
+     "pf_tau": 20711069707.820953,
+     "m_cond": 0.6038591,
+     "bipolar_risk": false
+    },
+    {
+     "t_k": 900.0,
+     "carrier": "n",
+     "n_target": 1e+19,
+     "s_mean_uvk": -472.82657,
+     "s_uvk": [
+      -568.2,
+      -425.2,
+      -425.1
+     ],
+     "sigma_tau_mean": 4.6533333141957805e+17,
+     "pf_tau": 104032223016.18878,
+     "m_cond": 0.6039439,
+     "bipolar_risk": false
+    },
+    {
+     "t_k": 900.0,
+     "carrier": "n",
+     "n_target": 1e+20,
+     "s_mean_uvk": -293.52106,
+     "s_uvk": [
+      -430.2,
+      -225.2,
+      -225.2
+     ],
+     "sigma_tau_mean": 4.721319962732033e+18,
+     "pf_tau": 406763462873.33075,
+     "m_cond": 0.6054674,
+     "bipolar_risk": false
+    },
+    {
+     "t_k": 900.0,
+     "carrier": "n",
+     "n_target": 1e+21,
+     "s_mean_uvk": -142.12706,
+     "s_uvk": [
+      -309.0,
+      -58.7,
+      -58.7
+     ],
+     "sigma_tau_mean": 3.998171347361628e+19,
+     "pf_tau": 807634671633.1729,
+     "m_cond": 0.70205945,
+     "bipolar_risk": false
+    },
+    {
+     "t_k": 300.0,
+     "carrier": "p",
+     "n_target": 1e+18,
+     "s_mean_uvk": 707.3691,
+     "s_uvk": [
+      699.7,
+      699.8,
+      722.6
+     ],
+     "sigma_tau_mean": 1.3740645699817112e+16,
+     "pf_tau": 6875421250.15782,
+     "m_cond": 2.0215535,
+     "bipolar_risk": false
+    },
+    {
+     "t_k": 300.0,
+     "carrier": "p",
+     "n_target": 1e+19,
+     "s_mean_uvk": 504.13843,
+     "s_uvk": [
+      496.5,
+      496.6,
+      519.4
+     ],
+     "sigma_tau_mean": 1.456337615162063e+17,
+     "pf_tau": 37013627941.41142,
+     "m_cond": 2.0237377,
+     "bipolar_risk": false
+    },
+    {
+     "t_k": 300.0,
+     "carrier": "p",
+     "n_target": 1e+20,
+     "s_mean_uvk": 309.41956,
+     "s_uvk": [
+      301.8,
+      301.9,
+      324.5
+     ],
+     "sigma_tau_mean": 1.4184166929650511e+18,
+     "pf_tau": 135799868763.67216,
+     "m_cond": 2.0454206,
+     "bipolar_risk": false
+    },
+    {
+     "t_k": 300.0,
+     "carrier": "p",
+     "n_target": 1e+21,
+     "s_mean_uvk": 134.99316,
+     "s_uvk": [
+      128.7,
+      128.7,
+      147.6
+     ],
+     "sigma_tau_mean": 1.2251961621939692e+19,
+     "pf_tau": 223269393625.04794,
+     "m_cond": 2.2423482,
+     "bipolar_risk": false
+    },
+    {
+     "t_k": 600.0,
+     "carrier": "p",
+     "n_target": 1e+18,
+     "s_mean_uvk": 790.63586,
+     "s_uvk": [
+      787.6,
+      787.6,
+      796.7
+     ],
+     "sigma_tau_mean": 1.0897350027748198e+16,
+     "pf_tau": 6811988614.820837,
+     "m_cond": 2.6448076,
+     "bipolar_risk": false
+    },
+    {
+     "t_k": 600.0,
+     "carrier": "p",
+     "n_target": 1e+19,
+     "s_mean_uvk": 591.9557,
+     "s_uvk": [
+      589.0,
+      589.0,
+      597.8
+     ],
+     "sigma_tau_mean": 1.095761305966675e+17,
+     "pf_tau": 38396737013.46922,
+     "m_cond": 2.646628,
+     "bipolar_risk": false
+    },
+    {
+     "t_k": 600.0,
+     "carrier": "p",
+     "n_target": 1e+20,
+     "s_mean_uvk": 395.63474,
+     "s_uvk": [
+      392.9,
+      392.9,
+      401.1
+     ],
+     "sigma_tau_mean": 1.071127370425705e+18,
+     "pf_tau": 167660178211.79764,
+     "m_cond": 2.6662633,
+     "bipolar_risk": false
+    },
+    {
+     "t_k": 600.0,
+     "carrier": "p",
+     "n_target": 1e+21,
+     "s_mean_uvk": 207.00505,
+     "s_uvk": [
+      205.9,
+      205.9,
+      209.2
+     ],
+     "sigma_tau_mean": 9.650569988156148e+18,
+     "pf_tau": 413537439160.6131,
+     "m_cond": 2.8576677,
+     "bipolar_risk": false
+    },
+    {
+     "t_k": 900.0,
+     "carrier": "p",
+     "n_target": 1e+18,
+     "s_mean_uvk": 850.0968,
+     "s_uvk": [
+      833.2,
+      858.6,
+      858.6
+     ],
+     "sigma_tau_mean": 8089877610376683.0,
+     "pf_tau": 5846268002.254541,
+     "m_cond": 3.4639828,
+     "bipolar_risk": false
+    },
+    {
+     "t_k": 900.0,
+     "carrier": "p",
+     "n_target": 1e+19,
+     "s_mean_uvk": 653.0872,
+     "s_uvk": [
+      635.8,
+      661.7,
+      661.7
+     ],
+     "sigma_tau_mean": 7.988247318442182e+16,
+     "pf_tau": 34071707637.979275,
+     "m_cond": 3.4654832,
+     "bipolar_risk": false
+    },
+    {
+     "t_k": 900.0,
+     "carrier": "p",
+     "n_target": 1e+20,
+     "s_mean_uvk": 453.73666,
+     "s_uvk": [
+      436.0,
+      462.6,
+      462.6
+     ],
+     "sigma_tau_mean": 8.078398790437997e+17,
+     "pf_tau": 166315620428.4304,
+     "m_cond": 3.4854472,
+     "bipolar_risk": false
+    },
+    {
+     "t_k": 900.0,
+     "carrier": "p",
+     "n_target": 1e+21,
+     "s_mean_uvk": 260.39197,
+     "s_uvk": [
+      238.3,
+      271.4,
+      271.4
+     ],
+     "sigma_tau_mean": 7.608102962466861e+18,
+     "pf_tau": 515859641195.62695,
+     "m_cond": 3.6875682,
+     "bipolar_risk": false
+    }
+   ]
+  },
+  "transport_mbj": null
+ }
+}

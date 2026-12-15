@@ -1,0 +1,147 @@
+{
+ "target": "Ba2ZrO4",
+ "table": "energy_runs_pbe",
+ "corners": [
+  "BaO",
+  "ZrO2",
+  "BaO2"
+ ],
+ "n_system_hull_phases": 14,
+ "phases": [
+  {
+   "formula": "BaO",
+   "x": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "dE_meV_per_atom": -0.0,
+   "mat_id": "agm001192060",
+   "target": false
+  },
+  {
+   "formula": "Ba2ZrO4",
+   "x": [
+    0.666667,
+    0.333333,
+    0.0
+   ],
+   "dE_meV_per_atom": -183.62,
+   "mat_id": "agm001074224",
+   "target": true
+  },
+  {
+   "formula": "Ba3Zr2O7",
+   "x": [
+    0.6,
+    0.4,
+    0.0
+   ],
+   "dE_meV_per_atom": -202.86,
+   "mat_id": "agm002175775",
+   "target": false
+  },
+  {
+   "formula": "BaZrO3",
+   "x": [
+    0.5,
+    0.5,
+    0.0
+   ],
+   "dE_meV_per_atom": -223.3,
+   "mat_id": "agm003129439",
+   "target": false
+  },
+  {
+   "formula": "Ba2O3",
+   "x": [
+    0.5,
+    0.0,
+    0.5
+   ],
+   "dE_meV_per_atom": -2.21,
+   "mat_id": "agm104473427",
+   "target": false
+  },
+  {
+   "formula": "ZrO2",
+   "x": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "dE_meV_per_atom": -0.0,
+   "mat_id": "agm003212171",
+   "target": false
+  },
+  {
+   "formula": "BaO2",
+   "x": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm001907021",
+   "target": false
+  }
+ ],
+ "tie_lines": [
+  [
+   "Ba2O3",
+   "Ba2ZrO4"
+  ],
+  [
+   "Ba2O3",
+   "BaO"
+  ],
+  [
+   "Ba2O3",
+   "BaO2"
+  ],
+  [
+   "Ba2ZrO4",
+   "Ba3Zr2O7"
+  ],
+  [
+   "Ba2ZrO4",
+   "BaO"
+  ],
+  [
+   "Ba2ZrO4",
+   "BaO2"
+  ],
+  [
+   "Ba2ZrO4",
+   "BaZrO3"
+  ],
+  [
+   "Ba3Zr2O7",
+   "BaO2"
+  ],
+  [
+   "Ba3Zr2O7",
+   "BaZrO3"
+  ],
+  [
+   "BaO2",
+   "BaZrO3"
+  ],
+  [
+   "BaO2",
+   "ZrO2"
+  ],
+  [
+   "BaZrO3",
+   "ZrO2"
+  ]
+ ],
+ "target_neighbours": [
+  "Ba2O3",
+  "Ba3Zr2O7",
+  "BaO",
+  "BaO2",
+  "BaZrO3"
+ ],
+ "note": ""
+}
