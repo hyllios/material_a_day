@@ -1,0 +1,28 @@
+{
+ "source": "/home/users/marqumln/nas-data-001/espresso/agm",
+ "method": "Quantum ESPRESSO, DFPT, PBEsol",
+ "n_runs": 94288,
+ "exact": [],
+ "same_composition": [
+  {
+   "mat_id": "agm005400483",
+   "kind": "imag",
+   "run": "batch-097/imag/Ge3As3Rb_agm005400483",
+   "spacegroup": 223,
+   "conventional_cell": [
+    7.291,
+    7.291,
+    7.291,
+    90.0,
+    90.0,
+    90.0
+   ],
+   "nsites_primitive": 14,
+   "files": [
+    "el-bs.pdf",
+    "geo_opt.cif"
+   ]
+  }
+ ],
+ "experiment": []
+}

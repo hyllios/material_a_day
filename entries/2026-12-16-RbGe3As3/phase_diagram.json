@@ -1,0 +1,335 @@
+{
+ "target": "Rb(GeAs)3",
+ "table": "energy_runs_pbe",
+ "corners": [
+  "As",
+  "Ge",
+  "Rb"
+ ],
+ "n_system_hull_phases": 16,
+ "phases": [
+  {
+   "formula": "As",
+   "x": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm135086247",
+   "target": false
+  },
+  {
+   "formula": "Rb3As11",
+   "x": [
+    0.785714,
+    0.0,
+    0.214286
+   ],
+   "dE_meV_per_atom": -280.9,
+   "mat_id": "agm003283687",
+   "target": false
+  },
+  {
+   "formula": "GeAs2",
+   "x": [
+    0.666667,
+    0.333333,
+    0.0
+   ],
+   "dE_meV_per_atom": -48.92,
+   "mat_id": "agm003232557",
+   "target": false
+  },
+  {
+   "formula": "Rb2As3",
+   "x": [
+    0.6,
+    0.0,
+    0.4
+   ],
+   "dE_meV_per_atom": -418.08,
+   "mat_id": "agm003206697",
+   "target": false
+  },
+  {
+   "formula": "GeAs",
+   "x": [
+    0.5,
+    0.5,
+    0.0
+   ],
+   "dE_meV_per_atom": -46.01,
+   "mat_id": "agm002214718",
+   "target": false
+  },
+  {
+   "formula": "RbAs",
+   "x": [
+    0.5,
+    0.0,
+    0.5
+   ],
+   "dE_meV_per_atom": -427.6,
+   "mat_id": "agm003219892",
+   "target": false
+  },
+  {
+   "formula": "Rb5As4",
+   "x": [
+    0.444444,
+    0.0,
+    0.555556
+   ],
+   "dE_meV_per_atom": -406.19,
+   "mat_id": "agm002198500",
+   "target": false
+  },
+  {
+   "formula": "Rb(GeAs)3",
+   "x": [
+    0.428571,
+    0.428571,
+    0.142857
+   ],
+   "dE_meV_per_atom": -211.37,
+   "mat_id": "agm003237248",
+   "target": true
+  },
+  {
+   "formula": "Rb2GeAs2",
+   "x": [
+    0.4,
+    0.2,
+    0.4
+   ],
+   "dE_meV_per_atom": -395.29,
+   "mat_id": "agm002152384",
+   "target": false
+  },
+  {
+   "formula": "Rb5GeAs3",
+   "x": [
+    0.333333,
+    0.111111,
+    0.555556
+   ],
+   "dE_meV_per_atom": -386.52,
+   "mat_id": "agm012563275",
+   "target": false
+  },
+  {
+   "formula": "Rb3As",
+   "x": [
+    0.25,
+    0.0,
+    0.75
+   ],
+   "dE_meV_per_atom": -258.07,
+   "mat_id": "agm003262956",
+   "target": false
+  },
+  {
+   "formula": "Ge",
+   "x": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm003157426",
+   "target": false
+  },
+  {
+   "formula": "Rb3Ge23",
+   "x": [
+    0.0,
+    0.884615,
+    0.115385
+   ],
+   "dE_meV_per_atom": -71.06,
+   "mat_id": "agm007759595",
+   "target": false
+  },
+  {
+   "formula": "Rb4Ge23",
+   "x": [
+    0.0,
+    0.851852,
+    0.148148
+   ],
+   "dE_meV_per_atom": -90.09,
+   "mat_id": "agm006221580",
+   "target": false
+  },
+  {
+   "formula": "RbGe",
+   "x": [
+    0.0,
+    0.5,
+    0.5
+   ],
+   "dE_meV_per_atom": -186.09,
+   "mat_id": "agm003241163",
+   "target": false
+  },
+  {
+   "formula": "Rb",
+   "x": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm010203482",
+   "target": false
+  }
+ ],
+ "tie_lines": [
+  [
+   "As",
+   "GeAs2"
+  ],
+  [
+   "As",
+   "Rb3As11"
+  ],
+  [
+   "Ge",
+   "GeAs"
+  ],
+  [
+   "Ge",
+   "GeAs2"
+  ],
+  [
+   "Ge",
+   "Rb(GeAs)3"
+  ],
+  [
+   "Ge",
+   "Rb2GeAs2"
+  ],
+  [
+   "Ge",
+   "Rb3Ge23"
+  ],
+  [
+   "GeAs",
+   "GeAs2"
+  ],
+  [
+   "GeAs",
+   "Rb(GeAs)3"
+  ],
+  [
+   "GeAs2",
+   "Rb(GeAs)3"
+  ],
+  [
+   "GeAs2",
+   "Rb3As11"
+  ],
+  [
+   "Rb",
+   "Rb3As"
+  ],
+  [
+   "Rb",
+   "Rb5GeAs3"
+  ],
+  [
+   "Rb",
+   "RbGe"
+  ],
+  [
+   "Rb(GeAs)3",
+   "Rb2As3"
+  ],
+  [
+   "Rb(GeAs)3",
+   "Rb2GeAs2"
+  ],
+  [
+   "Rb(GeAs)3",
+   "Rb3As11"
+  ],
+  [
+   "Rb2As3",
+   "Rb2GeAs2"
+  ],
+  [
+   "Rb2As3",
+   "Rb3As11"
+  ],
+  [
+   "Rb2As3",
+   "RbAs"
+  ],
+  [
+   "Rb2GeAs2",
+   "Rb3Ge23"
+  ],
+  [
+   "Rb2GeAs2",
+   "Rb4Ge23"
+  ],
+  [
+   "Rb2GeAs2",
+   "Rb5GeAs3"
+  ],
+  [
+   "Rb2GeAs2",
+   "RbAs"
+  ],
+  [
+   "Rb2GeAs2",
+   "RbGe"
+  ],
+  [
+   "Rb3As",
+   "Rb5As4"
+  ],
+  [
+   "Rb3As",
+   "Rb5GeAs3"
+  ],
+  [
+   "Rb3As",
+   "RbAs"
+  ],
+  [
+   "Rb3Ge23",
+   "Rb4Ge23"
+  ],
+  [
+   "Rb4Ge23",
+   "RbGe"
+  ],
+  [
+   "Rb5As4",
+   "Rb5GeAs3"
+  ],
+  [
+   "Rb5As4",
+   "RbAs"
+  ],
+  [
+   "Rb5GeAs3",
+   "RbAs"
+  ],
+  [
+   "Rb5GeAs3",
+   "RbGe"
+  ]
+ ],
+ "target_neighbours": [
+  "Ge",
+  "GeAs",
+  "GeAs2",
+  "Rb2As3",
+  "Rb2GeAs2",
+  "Rb3As11"
+ ],
+ "note": ""
+}
