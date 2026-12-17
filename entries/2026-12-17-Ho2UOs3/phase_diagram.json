@@ -1,0 +1,165 @@
+{
+ "target": "Ho2UOs3",
+ "table": "energy_runs_pbe",
+ "corners": [
+  "Ho",
+  "Os",
+  "U"
+ ],
+ "n_system_hull_phases": 8,
+ "phases": [
+  {
+   "formula": "Ho",
+   "x": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm009674554",
+   "target": false
+  },
+  {
+   "formula": "Ho3Os",
+   "x": [
+    0.75,
+    0.25,
+    0.0
+   ],
+   "dE_meV_per_atom": -215.42,
+   "mat_id": "agm010184968",
+   "target": false
+  },
+  {
+   "formula": "HoOs2",
+   "x": [
+    0.333333,
+    0.666667,
+    0.0
+   ],
+   "dE_meV_per_atom": -263.87,
+   "mat_id": "agm002154432",
+   "target": false
+  },
+  {
+   "formula": "Ho2UOs3",
+   "x": [
+    0.333333,
+    0.5,
+    0.166667
+   ],
+   "dE_meV_per_atom": -300.51,
+   "mat_id": "agm032233857",
+   "target": true
+  },
+  {
+   "formula": "Os",
+   "x": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm002232185",
+   "target": false
+  },
+  {
+   "formula": "UOs3",
+   "x": [
+    0.0,
+    0.75,
+    0.25
+   ],
+   "dE_meV_per_atom": -193.51,
+   "mat_id": "agm001190847",
+   "target": false
+  },
+  {
+   "formula": "U2Os",
+   "x": [
+    0.0,
+    0.333333,
+    0.666667
+   ],
+   "dE_meV_per_atom": -189.01,
+   "mat_id": "agm010185701",
+   "target": false
+  },
+  {
+   "formula": "U",
+   "x": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm003269444",
+   "target": false
+  }
+ ],
+ "tie_lines": [
+  [
+   "Ho",
+   "Ho3Os"
+  ],
+  [
+   "Ho",
+   "U"
+  ],
+  [
+   "Ho2UOs3",
+   "Ho3Os"
+  ],
+  [
+   "Ho2UOs3",
+   "HoOs2"
+  ],
+  [
+   "Ho2UOs3",
+   "U2Os"
+  ],
+  [
+   "Ho2UOs3",
+   "UOs3"
+  ],
+  [
+   "Ho3Os",
+   "HoOs2"
+  ],
+  [
+   "Ho3Os",
+   "U"
+  ],
+  [
+   "Ho3Os",
+   "U2Os"
+  ],
+  [
+   "HoOs2",
+   "Os"
+  ],
+  [
+   "HoOs2",
+   "UOs3"
+  ],
+  [
+   "Os",
+   "UOs3"
+  ],
+  [
+   "U",
+   "U2Os"
+  ],
+  [
+   "U2Os",
+   "UOs3"
+  ]
+ ],
+ "target_neighbours": [
+  "Ho3Os",
+  "HoOs2",
+  "U2Os",
+  "UOs3"
+ ],
+ "note": ""
+}
