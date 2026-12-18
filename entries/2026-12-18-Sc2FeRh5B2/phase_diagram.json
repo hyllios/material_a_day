@@ -1,0 +1,88 @@
+{
+ "target": "Sc2FeB2Rh5",
+ "table": "energy_runs_pbe",
+ "corners": [
+  "Fe2B",
+  "ScBRh3",
+  "ScRh"
+ ],
+ "n_system_hull_phases": 32,
+ "phases": [
+  {
+   "formula": "Fe2B",
+   "x": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm003201682",
+   "target": false
+  },
+  {
+   "formula": "Sc2FeB2Rh5",
+   "x": [
+    0.2,
+    0.6,
+    0.2
+   ],
+   "dE_meV_per_atom": -8.51,
+   "mat_id": "agm005245874",
+   "target": true
+  },
+  {
+   "formula": "ScBRh3",
+   "x": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm002407903",
+   "target": false
+  },
+  {
+   "formula": "ScRh",
+   "x": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "dE_meV_per_atom": -0.0,
+   "mat_id": "agm001191620",
+   "target": false
+  }
+ ],
+ "tie_lines": [
+  [
+   "Fe2B",
+   "Sc2FeB2Rh5"
+  ],
+  [
+   "Fe2B",
+   "ScBRh3"
+  ],
+  [
+   "Fe2B",
+   "ScRh"
+  ],
+  [
+   "Sc2FeB2Rh5",
+   "ScBRh3"
+  ],
+  [
+   "Sc2FeB2Rh5",
+   "ScRh"
+  ],
+  [
+   "ScBRh3",
+   "ScRh"
+  ]
+ ],
+ "target_neighbours": [
+  "Fe2B",
+  "ScBRh3",
+  "ScRh"
+ ],
+ "note": "tie lines of the section that are not tie lines of the full hull (the equilibrium leaves the plane there): Sc2FeB2Rh5-ScRh, ScBRh3-ScRh"
+}
