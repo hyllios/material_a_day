@@ -1,0 +1,107 @@
+{
+ "target": "Rb4CrPCl12",
+ "table": "energy_runs_pbe",
+ "corners": [
+  "CrCl3",
+  "PCl5",
+  "RbCl"
+ ],
+ "n_system_hull_phases": 21,
+ "phases": [
+  {
+   "formula": "CrCl3",
+   "x": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm003264339",
+   "target": false
+  },
+  {
+   "formula": "Rb3Cr2Cl9",
+   "x": [
+    0.4,
+    0.0,
+    0.6
+   ],
+   "dE_meV_per_atom": -57.2,
+   "mat_id": "agm005612019",
+   "target": false
+  },
+  {
+   "formula": "Rb4CrPCl12",
+   "x": [
+    0.166667,
+    0.166667,
+    0.666667
+   ],
+   "dE_meV_per_atom": -32.18,
+   "mat_id": "agm021965131",
+   "target": true
+  },
+  {
+   "formula": "PCl5",
+   "x": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm003222667",
+   "target": false
+  },
+  {
+   "formula": "RbCl",
+   "x": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm003157439",
+   "target": false
+  }
+ ],
+ "tie_lines": [
+  [
+   "CrCl3",
+   "PCl5"
+  ],
+  [
+   "CrCl3",
+   "Rb3Cr2Cl9"
+  ],
+  [
+   "PCl5",
+   "Rb3Cr2Cl9"
+  ],
+  [
+   "PCl5",
+   "Rb4CrPCl12"
+  ],
+  [
+   "PCl5",
+   "RbCl"
+  ],
+  [
+   "Rb3Cr2Cl9",
+   "Rb4CrPCl12"
+  ],
+  [
+   "Rb3Cr2Cl9",
+   "RbCl"
+  ],
+  [
+   "Rb4CrPCl12",
+   "RbCl"
+  ]
+ ],
+ "target_neighbours": [
+  "PCl5",
+  "Rb3Cr2Cl9",
+  "RbCl"
+ ],
+ "note": ""
+}
