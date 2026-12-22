@@ -1,0 +1,104 @@
+{
+ "target": "CsBe2BO3F2",
+ "table": "energy_runs_pbe",
+ "corners": [
+  "Be2BO3F",
+  "CsBeF3",
+  "CsF"
+ ],
+ "n_system_hull_phases": 38,
+ "phases": [
+  {
+   "formula": "Be2BO3F",
+   "x": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm003216005",
+   "target": false
+  },
+  {
+   "formula": "CsBe2BO3F2",
+   "x": [
+    0.5,
+    0.0,
+    0.5
+   ],
+   "dE_meV_per_atom": -63.51,
+   "mat_id": "agm003268031",
+   "target": true
+  },
+  {
+   "formula": "CsBeF3",
+   "x": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm003225755",
+   "target": false
+  },
+  {
+   "formula": "Cs2BeF4",
+   "x": [
+    0.0,
+    0.5,
+    0.5
+   ],
+   "dE_meV_per_atom": -58.16,
+   "mat_id": "agm003236383",
+   "target": false
+  },
+  {
+   "formula": "CsF",
+   "x": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm003157441",
+   "target": false
+  }
+ ],
+ "tie_lines": [
+  [
+   "Be2BO3F",
+   "CsBe2BO3F2"
+  ],
+  [
+   "Be2BO3F",
+   "CsBeF3"
+  ],
+  [
+   "Cs2BeF4",
+   "CsBe2BO3F2"
+  ],
+  [
+   "Cs2BeF4",
+   "CsBeF3"
+  ],
+  [
+   "Cs2BeF4",
+   "CsF"
+  ],
+  [
+   "CsBe2BO3F2",
+   "CsBeF3"
+  ],
+  [
+   "CsBe2BO3F2",
+   "CsF"
+  ]
+ ],
+ "target_neighbours": [
+  "Be2BO3F",
+  "Cs2BeF4",
+  "CsBeF3",
+  "CsF"
+ ],
+ "note": ""
+}
