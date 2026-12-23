@@ -1,0 +1,103 @@
+{
+ "target": "RbHfCuS3",
+ "table": "energy_runs_pbe",
+ "corners": [
+  "Cu",
+  "HfS2",
+  "RbCuS"
+ ],
+ "n_system_hull_phases": 34,
+ "phases": [
+  {
+   "formula": "Cu",
+   "x": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm067192088",
+   "target": false
+  },
+  {
+   "formula": "HfS2",
+   "x": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "dE_meV_per_atom": -0.0,
+   "mat_id": "agm003136973",
+   "target": false
+  },
+  {
+   "formula": "Rb2Hf3(CuS4)2",
+   "x": [
+    0.0,
+    0.6,
+    0.4
+   ],
+   "dE_meV_per_atom": -97.37,
+   "mat_id": "agm009206868",
+   "target": false
+  },
+  {
+   "formula": "RbHfCuS3",
+   "x": [
+    0.0,
+    0.5,
+    0.5
+   ],
+   "dE_meV_per_atom": -105.03,
+   "mat_id": "agm002182268",
+   "target": true
+  },
+  {
+   "formula": "RbCuS",
+   "x": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm005483334",
+   "target": false
+  }
+ ],
+ "tie_lines": [
+  [
+   "Cu",
+   "HfS2"
+  ],
+  [
+   "Cu",
+   "Rb2Hf3(CuS4)2"
+  ],
+  [
+   "Cu",
+   "RbCuS"
+  ],
+  [
+   "Cu",
+   "RbHfCuS3"
+  ],
+  [
+   "HfS2",
+   "Rb2Hf3(CuS4)2"
+  ],
+  [
+   "Rb2Hf3(CuS4)2",
+   "RbHfCuS3"
+  ],
+  [
+   "RbCuS",
+   "RbHfCuS3"
+  ]
+ ],
+ "target_neighbours": [
+  "Cu",
+  "Rb2Hf3(CuS4)2",
+  "RbCuS"
+ ],
+ "note": ""
+}
