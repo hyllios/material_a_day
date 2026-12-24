@@ -1,0 +1,108 @@
+{
+ "target": "TiGaRh3Se8",
+ "table": "energy_runs_pbe",
+ "corners": [
+  "Ga2Se3",
+  "Rh2Se3",
+  "TiSe2"
+ ],
+ "n_system_hull_phases": 41,
+ "phases": [
+  {
+   "formula": "Ga2Se3",
+   "x": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm002151080",
+   "target": false
+  },
+  {
+   "formula": "GaRhSe3",
+   "x": [
+    0.5,
+    0.5,
+    0.0
+   ],
+   "dE_meV_per_atom": -20.19,
+   "mat_id": "agm002151733",
+   "target": false
+  },
+  {
+   "formula": "TiGaRh3Se8",
+   "x": [
+    0.166667,
+    0.5,
+    0.333333
+   ],
+   "dE_meV_per_atom": -43.55,
+   "mat_id": "agm021894293",
+   "target": true
+  },
+  {
+   "formula": "Rh2Se3",
+   "x": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "dE_meV_per_atom": -0.0,
+   "mat_id": "agm003226218",
+   "target": false
+  },
+  {
+   "formula": "TiSe2",
+   "x": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "dE_meV_per_atom": -0.0,
+   "mat_id": "agm003295147",
+   "target": false
+  }
+ ],
+ "tie_lines": [
+  [
+   "Ga2Se3",
+   "GaRhSe3"
+  ],
+  [
+   "Ga2Se3",
+   "TiGaRh3Se8"
+  ],
+  [
+   "Ga2Se3",
+   "TiSe2"
+  ],
+  [
+   "GaRhSe3",
+   "Rh2Se3"
+  ],
+  [
+   "GaRhSe3",
+   "TiGaRh3Se8"
+  ],
+  [
+   "Rh2Se3",
+   "TiGaRh3Se8"
+  ],
+  [
+   "Rh2Se3",
+   "TiSe2"
+  ],
+  [
+   "TiGaRh3Se8",
+   "TiSe2"
+  ]
+ ],
+ "target_neighbours": [
+  "Ga2Se3",
+  "GaRhSe3",
+  "Rh2Se3",
+  "TiSe2"
+ ],
+ "note": "tie lines of the section that are not tie lines of the full hull (the equilibrium leaves the plane there): GaRhSe3-Rh2Se3"
+}

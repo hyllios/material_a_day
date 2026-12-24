@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_TiGaRh3Se8
+_symmetry_space_group_name_H-M   R3m
+_cell_length_a   7.49815464
+_cell_length_b   7.49815464
+_cell_length_c   17.36232543
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   120.00000000
+_symmetry_Int_Tables_number   160
+_chemical_formula_structural   TiGaRh3Se8
+_chemical_formula_sum   'Ti3 Ga3 Rh9 Se24'
+_cell_volume   845.37093041
+_cell_formula_units_Z   3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  '-y, x-y, z'
+  3  '-x+y, -x, z'
+  4  '-y, -x, z'
+  5  '-x+y, y, z'
+  6  'x, x-y, z'
+  7  'x+2/3, y+1/3, z+1/3'
+  8  '-y+2/3, x-y+1/3, z+1/3'
+  9  '-x+y+2/3, -x+1/3, z+1/3'
+  10  '-y+2/3, -x+1/3, z+1/3'
+  11  '-x+y+2/3, y+1/3, z+1/3'
+  12  'x+2/3, x-y+1/3, z+1/3'
+  13  'x+1/3, y+2/3, z+2/3'
+  14  '-y+1/3, x-y+2/3, z+2/3'
+  15  '-x+y+1/3, -x+2/3, z+2/3'
+  16  '-y+1/3, -x+2/3, z+2/3'
+  17  '-x+y+1/3, y+2/3, z+2/3'
+  18  'x+1/3, x-y+2/3, z+2/3'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ti  Ti0  3  0.00000000  0.00000000  0.40652699  1
+  Ga  Ga1  3  0.00000000  0.00000000  0.98780286  1
+  Rh  Rh2  9  0.17187845  0.82812155  0.20258357  1
+  Se  Se3  9  0.17014682  0.34029364  0.46386054  1
+  Se  Se4  9  0.18659737  0.37319474  0.95322007  1
+  Se  Se5  3  0.00000000  0.00000000  0.13083786  1
+  Se  Se6  3  0.00000000  0.00000000  0.61130578  1
