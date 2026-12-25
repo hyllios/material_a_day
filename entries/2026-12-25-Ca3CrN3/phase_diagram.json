@@ -1,0 +1,253 @@
+{
+ "target": "Ca3CrN3",
+ "table": "energy_runs_pbe",
+ "corners": [
+  "Ca",
+  "Cr",
+  "N2"
+ ],
+ "n_system_hull_phases": 12,
+ "phases": [
+  {
+   "formula": "Ca",
+   "x": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm002140803",
+   "target": false
+  },
+  {
+   "formula": "Ca2N",
+   "x": [
+    0.666667,
+    0.0,
+    0.333333
+   ],
+   "dE_meV_per_atom": -757.09,
+   "mat_id": "agm003161305",
+   "target": false
+  },
+  {
+   "formula": "Ca3N2",
+   "x": [
+    0.6,
+    0.0,
+    0.4
+   ],
+   "dE_meV_per_atom": -791.49,
+   "mat_id": "agm003247312",
+   "target": false
+  },
+  {
+   "formula": "Ca5CrN5",
+   "x": [
+    0.454545,
+    0.090909,
+    0.454545
+   ],
+   "dE_meV_per_atom": -926.99,
+   "mat_id": "agm023195827",
+   "target": false
+  },
+  {
+   "formula": "Ca3CrN3",
+   "x": [
+    0.428571,
+    0.142857,
+    0.428571
+   ],
+   "dE_meV_per_atom": -933.54,
+   "mat_id": "agm003215853",
+   "target": true
+  },
+  {
+   "formula": "Ca3CrN4",
+   "x": [
+    0.375,
+    0.125,
+    0.5
+   ],
+   "dE_meV_per_atom": -951.67,
+   "mat_id": "agm006034557",
+   "target": false
+  },
+  {
+   "formula": "Ca2CrN3",
+   "x": [
+    0.333333,
+    0.166667,
+    0.5
+   ],
+   "dE_meV_per_atom": -1008.76,
+   "mat_id": "agm047238256",
+   "target": false
+  },
+  {
+   "formula": "CaN2",
+   "x": [
+    0.333333,
+    0.0,
+    0.666667
+   ],
+   "dE_meV_per_atom": -509.82,
+   "mat_id": "agm002163006",
+   "target": false
+  },
+  {
+   "formula": "Cr",
+   "x": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm003272963",
+   "target": false
+  },
+  {
+   "formula": "Cr2N",
+   "x": [
+    0.0,
+    0.666667,
+    0.333333
+   ],
+   "dE_meV_per_atom": -410.46,
+   "mat_id": "agm003267844",
+   "target": false
+  },
+  {
+   "formula": "CrN",
+   "x": [
+    0.0,
+    0.5,
+    0.5
+   ],
+   "dE_meV_per_atom": -542.24,
+   "mat_id": "agm102499003",
+   "target": false
+  },
+  {
+   "formula": "N2",
+   "x": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm003263869",
+   "target": false
+  }
+ ],
+ "tie_lines": [
+  [
+   "Ca",
+   "Ca2N"
+  ],
+  [
+   "Ca",
+   "Cr"
+  ],
+  [
+   "Ca2CrN3",
+   "Ca3CrN3"
+  ],
+  [
+   "Ca2CrN3",
+   "Ca3CrN4"
+  ],
+  [
+   "Ca2CrN3",
+   "Ca5CrN5"
+  ],
+  [
+   "Ca2CrN3",
+   "Cr"
+  ],
+  [
+   "Ca2CrN3",
+   "Cr2N"
+  ],
+  [
+   "Ca2CrN3",
+   "CrN"
+  ],
+  [
+   "Ca2CrN3",
+   "N2"
+  ],
+  [
+   "Ca2N",
+   "Ca3CrN3"
+  ],
+  [
+   "Ca2N",
+   "Ca3N2"
+  ],
+  [
+   "Ca2N",
+   "Ca5CrN5"
+  ],
+  [
+   "Ca2N",
+   "Cr"
+  ],
+  [
+   "Ca3CrN3",
+   "Ca5CrN5"
+  ],
+  [
+   "Ca3CrN3",
+   "Cr"
+  ],
+  [
+   "Ca3CrN4",
+   "Ca3N2"
+  ],
+  [
+   "Ca3CrN4",
+   "Ca5CrN5"
+  ],
+  [
+   "Ca3CrN4",
+   "CaN2"
+  ],
+  [
+   "Ca3CrN4",
+   "N2"
+  ],
+  [
+   "Ca3N2",
+   "Ca5CrN5"
+  ],
+  [
+   "Ca3N2",
+   "CaN2"
+  ],
+  [
+   "CaN2",
+   "N2"
+  ],
+  [
+   "Cr",
+   "Cr2N"
+  ],
+  [
+   "Cr2N",
+   "CrN"
+  ],
+  [
+   "CrN",
+   "N2"
+  ]
+ ],
+ "target_neighbours": [
+  "Ca2CrN3",
+  "Ca2N",
+  "Ca5CrN5",
+  "Cr"
+ ],
+ "note": ""
+}
