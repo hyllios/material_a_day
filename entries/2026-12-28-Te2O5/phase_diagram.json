@@ -1,0 +1,84 @@
+{
+ "target": "Te2O5",
+ "table": "energy_runs_pbe",
+ "corners": [
+  "O2",
+  "Te"
+ ],
+ "n_system_hull_phases": 5,
+ "phases": [
+  {
+   "formula": "O2",
+   "x": [
+    1.0,
+    0.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm002119100",
+   "target": false
+  },
+  {
+   "formula": "TeO3",
+   "x": [
+    0.75,
+    0.25
+   ],
+   "dE_meV_per_atom": -814.44,
+   "mat_id": "agm003263776",
+   "target": false
+  },
+  {
+   "formula": "Te2O5",
+   "x": [
+    0.714286,
+    0.285714
+   ],
+   "dE_meV_per_atom": -914.31,
+   "mat_id": "agm003215684",
+   "target": true
+  },
+  {
+   "formula": "TeO2",
+   "x": [
+    0.666667,
+    0.333333
+   ],
+   "dE_meV_per_atom": -1031.5,
+   "mat_id": "agm081390902",
+   "target": false
+  },
+  {
+   "formula": "Te",
+   "x": [
+    0.0,
+    1.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm003160956",
+   "target": false
+  }
+ ],
+ "tie_lines": [
+  [
+   "O2",
+   "TeO3"
+  ],
+  [
+   "Te",
+   "TeO2"
+  ],
+  [
+   "Te2O5",
+   "TeO2"
+  ],
+  [
+   "Te2O5",
+   "TeO3"
+  ]
+ ],
+ "target_neighbours": [
+  "TeO2",
+  "TeO3"
+ ],
+ "note": ""
+}
