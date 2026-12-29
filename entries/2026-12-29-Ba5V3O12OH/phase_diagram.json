@@ -1,0 +1,108 @@
+{
+ "target": "Ba5V3HO13",
+ "table": "energy_runs_pbe",
+ "corners": [
+  "BaO",
+  "Ba2V2O7",
+  "Ba(HO)2"
+ ],
+ "n_system_hull_phases": 35,
+ "phases": [
+  {
+   "formula": "BaO",
+   "x": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm001192060",
+   "target": false
+  },
+  {
+   "formula": "Ba3V2O8",
+   "x": [
+    0.5,
+    0.5,
+    0.0
+   ],
+   "dE_meV_per_atom": -112.28,
+   "mat_id": "agm003213488",
+   "target": false
+  },
+  {
+   "formula": "Ba5V3HO13",
+   "x": [
+    0.428571,
+    0.428571,
+    0.142857
+   ],
+   "dE_meV_per_atom": -125.45,
+   "mat_id": "agm005286523",
+   "target": true
+  },
+  {
+   "formula": "Ba2V2O7",
+   "x": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "dE_meV_per_atom": -0.0,
+   "mat_id": "agm003249857",
+   "target": false
+  },
+  {
+   "formula": "Ba(HO)2",
+   "x": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "dE_meV_per_atom": -0.0,
+   "mat_id": "agm005233066",
+   "target": false
+  }
+ ],
+ "tie_lines": [
+  [
+   "Ba(HO)2",
+   "Ba2V2O7"
+  ],
+  [
+   "Ba(HO)2",
+   "Ba5V3HO13"
+  ],
+  [
+   "Ba(HO)2",
+   "BaO"
+  ],
+  [
+   "Ba2V2O7",
+   "Ba3V2O8"
+  ],
+  [
+   "Ba2V2O7",
+   "Ba5V3HO13"
+  ],
+  [
+   "Ba3V2O8",
+   "Ba5V3HO13"
+  ],
+  [
+   "Ba3V2O8",
+   "BaO"
+  ],
+  [
+   "Ba5V3HO13",
+   "BaO"
+  ]
+ ],
+ "target_neighbours": [
+  "Ba(HO)2",
+  "Ba2V2O7",
+  "Ba3V2O8",
+  "BaO"
+ ],
+ "note": "tie lines of the section that are not tie lines of the full hull (the equilibrium leaves the plane there): Ba(HO)2-Ba2V2O7"
+}
