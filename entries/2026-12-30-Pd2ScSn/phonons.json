@@ -1,0 +1,44 @@
+{
+ "source": "/home/users/marqumln/nas-data-001/espresso/agm",
+ "method": "Quantum ESPRESSO, DFPT, PBEsol",
+ "n_runs": 94288,
+ "exact": [
+  {
+   "mat_id": "agm002354582",
+   "kind": "done",
+   "run": "batch-111/done/ScPd2Sn_agm002354582",
+   "lambda": 0.6715,
+   "wlog_K": 92.6,
+   "w2_K": 120.88756888220875,
+   "Tc_K_AllenDynes": {
+    "0.100": 3.011,
+    "0.120": 2.494,
+    "0.140": 2.021,
+    "0.160": 1.595
+   },
+   "spacegroup": 225,
+   "conventional_cell": [
+    6.491,
+    6.491,
+    6.491,
+    90.0,
+    90.0,
+    90.0
+   ],
+   "nsites_primitive": 4,
+   "phonon_max_cm1": 232.0,
+   "phonon_min_cm1": 1.0,
+   "files": [
+    "Eliashberg.dat",
+    "a2F.dos10",
+    "el-bs.pdf",
+    "geo_opt.cif",
+    "lambda",
+    "matdyn.dos",
+    "ph-bs.pdf"
+   ]
+  }
+ ],
+ "same_composition": [],
+ "experiment": []
+}
