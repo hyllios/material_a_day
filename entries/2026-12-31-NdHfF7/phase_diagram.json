@@ -1,0 +1,188 @@
+{
+ "target": "NdHfF7",
+ "table": "energy_runs_pbe",
+ "corners": [
+  "F2",
+  "Hf",
+  "Nd"
+ ],
+ "n_system_hull_phases": 9,
+ "phases": [
+  {
+   "formula": "F2",
+   "x": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm003188458",
+   "target": false
+  },
+  {
+   "formula": "NdF7",
+   "x": [
+    0.875,
+    0.0,
+    0.125
+   ],
+   "dE_meV_per_atom": -2101.3,
+   "mat_id": "agm133532699",
+   "target": false
+  },
+  {
+   "formula": "HfF4",
+   "x": [
+    0.8,
+    0.2,
+    0.0
+   ],
+   "dE_meV_per_atom": -3762.69,
+   "mat_id": "agm003239334",
+   "target": false
+  },
+  {
+   "formula": "NdHf2F11",
+   "x": [
+    0.785714,
+    0.142857,
+    0.071429
+   ],
+   "dE_meV_per_atom": -3870.19,
+   "mat_id": "agm003237111",
+   "target": false
+  },
+  {
+   "formula": "NdHfF7",
+   "x": [
+    0.777778,
+    0.111111,
+    0.111111
+   ],
+   "dE_meV_per_atom": -3921.12,
+   "mat_id": "agm024132781",
+   "target": true
+  },
+  {
+   "formula": "NdF3",
+   "x": [
+    0.75,
+    0.0,
+    0.25
+   ],
+   "dE_meV_per_atom": -4009.28,
+   "mat_id": "agm008112011",
+   "target": false
+  },
+  {
+   "formula": "NdF2",
+   "x": [
+    0.666667,
+    0.0,
+    0.333333
+   ],
+   "dE_meV_per_atom": -3651.03,
+   "mat_id": "agm002209608",
+   "target": false
+  },
+  {
+   "formula": "Hf",
+   "x": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm002154281",
+   "target": false
+  },
+  {
+   "formula": "Nd",
+   "x": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm010173752",
+   "target": false
+  }
+ ],
+ "tie_lines": [
+  [
+   "F2",
+   "HfF4"
+  ],
+  [
+   "F2",
+   "NdF7"
+  ],
+  [
+   "Hf",
+   "HfF4"
+  ],
+  [
+   "Hf",
+   "Nd"
+  ],
+  [
+   "Hf",
+   "NdF2"
+  ],
+  [
+   "Hf",
+   "NdF3"
+  ],
+  [
+   "Hf",
+   "NdHf2F11"
+  ],
+  [
+   "Hf",
+   "NdHfF7"
+  ],
+  [
+   "HfF4",
+   "NdF7"
+  ],
+  [
+   "HfF4",
+   "NdHf2F11"
+  ],
+  [
+   "Nd",
+   "NdF2"
+  ],
+  [
+   "NdF2",
+   "NdF3"
+  ],
+  [
+   "NdF3",
+   "NdF7"
+  ],
+  [
+   "NdF3",
+   "NdHfF7"
+  ],
+  [
+   "NdF7",
+   "NdHf2F11"
+  ],
+  [
+   "NdF7",
+   "NdHfF7"
+  ],
+  [
+   "NdHf2F11",
+   "NdHfF7"
+  ]
+ ],
+ "target_neighbours": [
+  "Hf",
+  "NdF3",
+  "NdF7",
+  "NdHf2F11"
+ ],
+ "note": ""
+}
