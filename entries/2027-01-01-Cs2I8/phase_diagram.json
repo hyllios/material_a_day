@@ -1,0 +1,84 @@
+{
+ "target": "CsI4",
+ "table": "energy_runs_pbe",
+ "corners": [
+  "Cs",
+  "I"
+ ],
+ "n_system_hull_phases": 5,
+ "phases": [
+  {
+   "formula": "Cs",
+   "x": [
+    1.0,
+    0.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm002145648",
+   "target": false
+  },
+  {
+   "formula": "CsI",
+   "x": [
+    0.5,
+    0.5
+   ],
+   "dE_meV_per_atom": -1545.72,
+   "mat_id": "agm003157762",
+   "target": false
+  },
+  {
+   "formula": "CsI3",
+   "x": [
+    0.25,
+    0.75
+   ],
+   "dE_meV_per_atom": -817.69,
+   "mat_id": "agm099096236",
+   "target": false
+  },
+  {
+   "formula": "CsI4",
+   "x": [
+    0.2,
+    0.8
+   ],
+   "dE_meV_per_atom": -655.63,
+   "mat_id": "agm003226367",
+   "target": true
+  },
+  {
+   "formula": "I",
+   "x": [
+    0.0,
+    1.0
+   ],
+   "dE_meV_per_atom": 0.0,
+   "mat_id": "agm095114941",
+   "target": false
+  }
+ ],
+ "tie_lines": [
+  [
+   "Cs",
+   "CsI"
+  ],
+  [
+   "CsI",
+   "CsI3"
+  ],
+  [
+   "CsI3",
+   "CsI4"
+  ],
+  [
+   "CsI4",
+   "I"
+  ]
+ ],
+ "target_neighbours": [
+  "CsI3",
+  "I"
+ ],
+ "note": ""
+}
